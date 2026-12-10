@@ -28,13 +28,13 @@ export function HomePage({ content }: PageProps) {
           {content.heroText ? <div className="av-lede"><Markdown text={content.heroText} /></div> : null}
         </div>
       </div>
-      <section id="visualizer" className="av-container av-tool" aria-label="Music visualizer">
+      <section id={tool?.id ?? "tool"} className="av-container av-tool" aria-label="Music visualizer">
         <Visualizer />
       </section>
       {body.map((section) => <Section key={section.id} section={section} />)}
       <Faq entries={(content.faq ?? []).map((f) => ({ question: f.question, answer: f.answer }))} title="Frequently asked questions" />
       {closing ? (
-        <Closing id={closing.id} title={closing.title} line={closing.body} action={<a className="av-btn" href="#visualizer">Open the visualizer</a>} />
+        <Closing id={closing.id} title={closing.title} line={closing.body} action={<a className="av-btn" href="#tool">Open the visualizer</a>} />
       ) : null}
     </Page>
   );

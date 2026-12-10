@@ -87,7 +87,7 @@ p{margin:0 0 1em}a{color:var(--accent)}
 `;
 
 export function SiteStyles() {
-  return <style data-shipsite-sheet="site" dangerouslySetInnerHTML={{ __html: css }} />;
+  return <style data-shipsite-sheet="site">{css}</style>;
 }
 
 /** Text with [label](href) links, in paragraphs split on blank lines. */

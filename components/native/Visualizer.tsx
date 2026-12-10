@@ -404,7 +404,7 @@ export default function Visualizer() {
       </div>
       {/* The audio element the Web Audio API listens to. */}
       <audio ref={audioRef} preload="auto" className="sr-only" />
-      <style dangerouslySetInnerHTML={{ __html: vizCss }} />
+      <style>{vizCss}</style>
     </div>
   );
 }
