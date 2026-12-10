@@ -38,6 +38,12 @@ enabled = true
 [env.preview.version_metadata]
 binding = "CF_VERSION_METADATA"
 
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "audio-visualizer-preview"
+database_id = "9b5827e1-3541-406c-8130-5b1e7dd67f72"
+migrations_dir = "migrations"
+
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-4b5ad5bb-24e-audio-visualize.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
@@ -57,6 +63,12 @@ enabled = true
 
 [env.production.version_metadata]
 binding = "CF_VERSION_METADATA"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "audio-visualizer-production"
+database_id = "aff97961-136f-4119-80a0-664d5fb80b47"
+migrations_dir = "migrations"
 
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-4b5ad5bb-24e-audio-visualize.shipsite-preview.dev"

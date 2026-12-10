@@ -6,653 +6,304 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Audio Visualizer – Free Music Visualizer Online",
-    "description": "Free audio visualizer online. Drop in a song, press play and watch a beat-reactive waveform follow it live in your browser. No sign-in, no upload, no watermark.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Home",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "b9012c8c92877defcd2cb22c7f5b1b824c264f91de7d5521564f83947f9eed8f",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:c64205a3ce7e586ec88d55f88fcd6de07e9469890f080c0080852a8256bd9107",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "Audio Visualizer Pricing: Free, Pro, Studio & One Song Pass",
-    "description": "Audio Visualizer pricing: start free, then Pro from $1 for your first month and $7.99 a month, Studio for release batches, or a One Song Pass with nothing that renews.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "1a1496448f5daf6df8c4be72aecd6e887ddc6d95a08d5b040a8098406333c31e",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:155029a3fd4eedc9324e77975ee9ed7887848b05c75704500c53c839e7787e84",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Audio Visualizer | Send a Question or Report a Problem",
-    "description": "Write to Audio Visualizer through the contact form: report a wrong result, ask for a feature, or get help with a plan, a bill or your data. What to include, and when to expect a reply.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "94c0531bd58ebd43cb0911490044fcb1e43d770b940b7d73199c4c98f8fde615",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:215f014cb373692949ffae9bf89eac4100b16967a43f11827535eabd4c691c66",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy | Audio Visualizer",
-    "description": "What Audio Visualizer collects: the audio you load for a paid export, your account email, plan details and Stripe payment status. What is never done with it, and how to ask for a copy or deletion.",
-    "index": true,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:f3002384043ba3729925f7c6a3536abd4b61c4e187541a32bc93e0747a33701a",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Service | Audio Visualizer",
-    "description": "The terms for using Audio Visualizer: your rights to the music you load and the videos you export, what a paid plan grants, acceptable use, and the limits on the site's liability.",
-    "index": true,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:2d5d2b601fa59489eba2155c59cf60c3ea47e317c6ea5b1952a1b6fe1c84b77f",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy | Audio Visualizer",
-    "description": "Which cookies Audio Visualizer sets: a sign-in session cookie and a checkout status cookie, how long each lasts, and why there are no advertising or tracking cookies on the site.",
-    "index": true,
-    "canonical": "/cookies/",
-    "navLabel": "Cookies",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:56ef5a3851c4e52bf04b16e0dc4acc35a44f5ef9e7d6da98014bef954240b65c",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Refund Policy | Audio Visualizer",
-    "description": "How refunds work at Audio Visualizer: subscriptions cancelled anytime, a full refund on an annual plan within 14 days, and why a used one-time pass is not returned.",
-    "index": true,
-    "canonical": "/refund/",
-    "navLabel": "Refunds",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:ef55930d6f18c46c9b3ecbe5fa4e08a37d9b6a1eb3243d94a11932b0ab673956",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Audio Visualizer – Free Music Visualizer Online",
+      "description": "Free audio visualizer online. Drop in a song, press play and watch a beat-reactive waveform follow it live in your browser. No sign-in, no upload, no watermark.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Home",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "b9012c8c92877defcd2cb22c7f5b1b824c264f91de7d5521564f83947f9eed8f",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:c64205a3ce7e586ec88d55f88fcd6de07e9469890f080c0080852a8256bd9107",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Audio Visualizer Pricing: Free, Pro, Studio & One Song Pass",
+      "description": "Audio Visualizer pricing: start free, then Pro from $1 for your first month and $7.99 a month, Studio for release batches, or a One Song Pass with nothing that renews.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "1a1496448f5daf6df8c4be72aecd6e887ddc6d95a08d5b040a8098406333c31e",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:155029a3fd4eedc9324e77975ee9ed7887848b05c75704500c53c839e7787e84",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Audio Visualizer | Send a Question or Report a Problem",
+      "description": "Write to Audio Visualizer through the contact form: report a wrong result, ask for a feature, or get help with a plan, a bill or your data. What to include, and when to expect a reply.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "94c0531bd58ebd43cb0911490044fcb1e43d770b940b7d73199c4c98f8fde615",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:215f014cb373692949ffae9bf89eac4100b16967a43f11827535eabd4c691c66",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy | Audio Visualizer",
+      "description": "What Audio Visualizer collects: the audio you load for a paid export, your account email, plan details and Stripe payment status. What is never done with it, and how to ask for a copy or deletion.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:f3002384043ba3729925f7c6a3536abd4b61c4e187541a32bc93e0747a33701a",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service | Audio Visualizer",
+      "description": "The terms for using Audio Visualizer: your rights to the music you load and the videos you export, what a paid plan grants, acceptable use, and the limits on the site's liability.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:2d5d2b601fa59489eba2155c59cf60c3ea47e317c6ea5b1952a1b6fe1c84b77f",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy | Audio Visualizer",
+      "description": "Which cookies Audio Visualizer sets: a sign-in session cookie and a checkout status cookie, how long each lasts, and why there are no advertising or tracking cookies on the site.",
+      "index": true,
+      "canonical": "/cookies/",
+      "navLabel": "Cookies",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:56ef5a3851c4e52bf04b16e0dc4acc35a44f5ef9e7d6da98014bef954240b65c",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund Policy | Audio Visualizer",
+      "description": "How refunds work at Audio Visualizer: subscriptions cancelled anytime, a full refund on an annual plan within 14 days, and why a used one-time pass is not returned.",
+      "index": true,
+      "canonical": "/refund/",
+      "navLabel": "Refunds",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:ef55930d6f18c46c9b3ecbe5fa4e08a37d9b6a1eb3243d94a11932b0ab673956",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    }
+  ],
   "nav": [
-  {
-    "label": "Home",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#ff6fae",
-  "surface": "#ffe4ee",
-  "text": "#2b1436",
-  "accent": "#7a1255",
-  "font": "Karla, system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "One wide container; the tool spans it on the first screen, s",
-  "navigationModel": "Logo left, two links grouped after it, Sign in at the far ri",
-  "heroComposition": "Headline of at most two lines and one sentence, a small phot",
-  "radiusFamily": "18px on the tool card and photographs, 10px on buttons and f",
-  "buttonGeometry": "48px tall, 10px radius, flat fill; primary deep magenta with",
-  "surfaceTreatment": "One pale pink card on the pink field; below it pale pink sec",
-  "backgroundTexture": "None: a flat bubble-gum pink field",
-  "dataDisplay": "Song name and time in tabular figures under the window; plan",
-  "iconLanguage": "Single-weight ink line icons, very few; the reshaping window",
-  "sectionSequence": [
-    "how-it-works",
-    "what-it-does-not-do",
-    "questions",
-    "back-to-the-tool"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "The window eases to its new shape when the frame shape chang",
-    "The picture fades in on the canvas when the first note plays",
-    "Control fills change in 220ms ease"
-  ],
-  "typeScale": 1.5,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 82,
-  "maxWidth": 1320,
-  "colors": {
     "background": "#ff6fae",
     "surface": "#ffe4ee",
     "text": "#2b1436",
     "accent": "#7a1255",
-    "secondary": "#5a127a",
-    "gradient": {
-      "angle": 165,
-      "from": "#ef64a3",
-      "to": "#d75393"
+    "font": "Karla, system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "One wide container; the tool spans it on the first screen, s",
+    "navigationModel": "Logo left, two links grouped after it, Sign in at the far ri",
+    "heroComposition": "Headline of at most two lines and one sentence, a small phot",
+    "radiusFamily": "18px on the tool card and photographs, 10px on buttons and f",
+    "buttonGeometry": "48px tall, 10px radius, flat fill; primary deep magenta with",
+    "surfaceTreatment": "One pale pink card on the pink field; below it pale pink sec",
+    "backgroundTexture": "None: a flat bubble-gum pink field",
+    "dataDisplay": "Song name and time in tabular figures under the window; plan",
+    "iconLanguage": "Single-weight ink line icons, very few; the reshaping window",
+    "sectionSequence": [
+      "how-it-works",
+      "what-it-does-not-do",
+      "questions",
+      "back-to-the-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "The window eases to its new shape when the frame shape chang",
+      "The picture fades in on the canvas when the first note plays",
+      "Control fills change in 220ms ease"
+    ],
+    "typeScale": 1.5,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 82,
+    "maxWidth": 1320,
+    "colors": {
+      "background": "#ff6fae",
+      "surface": "#ffe4ee",
+      "text": "#2b1436",
+      "accent": "#7a1255",
+      "secondary": "#5a127a",
+      "gradient": {
+        "angle": 165,
+        "from": "#ef64a3",
+        "to": "#d75393"
+      },
+      "font": "Karla, system-ui, sans-serif",
+      "headingFont": "Syne, system-ui, sans-serif"
     },
-    "font": "Karla, system-ui, sans-serif",
-    "headingFont": "Syne, system-ui, sans-serif"
-  },
-  "variantDefaults": {
-    "tool": "",
-    "hero": ""
-  },
-  "aestheticDirection": "release-day pink",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.1,
-      "section": 1.2
+    "variantDefaults": {
+      "tool": "",
+      "hero": ""
     },
-    "headingTracking": "-0.02em",
-    "displayFloorBoost": 1.05,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.4,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Watch your song move",
-    "lede": "Drop in a song and press play: a beat-reactive picture follows every kick and snare, live, with no upload."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "release-day pink",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.1,
+        "section": 1.2
       },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 8,
-            "children": [
-              {
-                "type": "hero",
-                "variant": "headline and one sentence only, nothing else above the tool",
-                "emphasis": "lead"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 4,
-            "collapse": "hide",
-            "children": [
-              {
-                "type": "media",
-                "variant": "small framed photograph at the top right, hidden on phones"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 12,
-            "children": [
-              {
-                "type": "tool",
-                "variant": "one wide card: ink viewing window left with song name, time",
-                "capability": "visualizer",
-                "motion": "the window's frame eases to its new shape when the aspect ch"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "plain numbers at text size, no icon tiles",
-                "source": "how-it-works"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "media",
-                "variant": "framed photograph with a one-line caption"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "media",
-                "variant": "framed photograph with a one-line caption"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "titled paragraphs on the surface tone, no icons",
-                "source": "limitations"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "faq",
-        "variant": "question in body-bold, answer in reading text, no boxes"
-      },
-      {
-        "type": "actions",
-        "variant": "one link saying Visualize a song now, anchored to the tool",
-        "source": "make-yours"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.02em",
+      "displayFloorBoost": 1.05,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.4,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "plan cards side by side: Free, Pro, Studio, One Song Pass; P",
-                  "source": "plans"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "table",
-                  "variant": "rows grouped under small headings, Pro column tinted",
-                  "source": "comparison",
-                  "mobilePresentation": "cards"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "faq",
-          "variant": "collapsed questions, one style site-wide",
-          "source": "faq"
-        },
-        {
-          "type": "prose",
-          "source": "assurance",
-          "emphasis": "quiet"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Watch your song move",
+      "lede": "Drop in a song and press play: a beat-reactive picture follows every kick and snare, live, with no upload."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "titled paragraphs, no icons",
-                  "source": "what-to-write"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "titled paragraphs on the surface tone",
-                  "source": "what-we-cannot-help-with"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/login/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "titled paragraphs, no icons",
-                  "source": "what-signing-in-gives"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "media",
-                  "variant": "small framed photograph"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "if-sign-in-fails"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/account/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "plan name and exports left as two large figures over short t",
-                  "source": "plan-and-usage"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "media",
-                  "variant": "small framed photograph"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "table",
-                  "source": "export-history",
-                  "mobilePresentation": "cards"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "source": "account-settings"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -769,922 +420,1291 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "plan cards side by side: Free, Pro, Studio, One Song Pass; P",
+                    "source": "plans"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "table",
+                    "variant": "rows grouped under small headings, Pro column tinted",
+                    "source": "comparison",
+                    "mobilePresentation": "cards"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "collapsed questions, one style site-wide",
+            "source": "faq"
+          },
+          {
+            "type": "prose",
+            "source": "assurance",
+            "emphasis": "quiet"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "titled paragraphs, no icons",
+                    "source": "what-to-write"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "titled paragraphs on the surface tone",
+                    "source": "what-we-cannot-help-with"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/login/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "titled paragraphs, no icons",
+                    "source": "what-signing-in-gives"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "small framed photograph"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "if-sign-in-fails"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/account/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "plan name and exports left as two large figures over short t",
+                    "source": "plan-and-usage"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "small framed photograph"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "table",
+                    "source": "export-history",
+                    "mobilePresentation": "cards"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "account-settings"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "headline and one sentence only, nothing else above the tool",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "collapse": "hide",
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "small framed photograph at the top right, hidden on phones"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "tool",
+                    "variant": "one wide card: ink viewing window left with song name, time",
+                    "capability": "visualizer",
+                    "motion": "the window's frame eases to its new shape when the aspect ch"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "plain numbers at text size, no icon tiles",
+                    "source": "how-it-works"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "framed photograph with a one-line caption"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "framed photograph with a one-line caption"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "titled paragraphs on the surface tone, no icons",
+                    "source": "limitations"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "question in body-bold, answer in reading text, no boxes"
+          },
+          {
+            "type": "actions",
+            "variant": "one link saying Visualize a song now, anchored to the tool",
+            "source": "make-yours"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "visualizer",
-    "title": "Audio Visualizer",
-    "jtbd": "Reads an audio file the visitor drops in, plays it and draws a style-driven, beat-reactive visual on a canvas that updates live when style, colors or aspect ratio change.",
-    "inputs": [
-      {
-        "id": "song",
-        "kind": "file",
-        "label": "Choose an audio file",
-        "required": true,
-        "typical": {
-          "kind": "song",
-          "profile": "a complete 3-5 min MP3 or M4A with vocals, 4-10 MB, 44.1 kHz"
+    {
+      "id": "visualizer",
+      "title": "Audio Visualizer",
+      "jtbd": "Reads an audio file the visitor drops in, plays it and draws a style-driven, beat-reactive visual on a canvas that updates live when style, colors or aspect ratio change.",
+      "inputs": [
+        {
+          "id": "song",
+          "kind": "file",
+          "label": "Choose an audio file",
+          "required": true,
+          "typical": {
+            "kind": "song",
+            "profile": "a complete 3-5 min MP3 or M4A with vocals, 4-10 MB, 44.1 kHz"
+          }
+        },
+        {
+          "id": "style",
+          "kind": "select",
+          "label": "Style",
+          "required": true,
+          "options": [
+            {
+              "value": "bars",
+              "label": "Spectrum bars"
+            },
+            {
+              "value": "wave",
+              "label": "Waveform"
+            },
+            {
+              "value": "circle",
+              "label": "Ring"
+            },
+            {
+              "value": "ribbon",
+              "label": "Ribbon"
+            },
+            {
+              "value": "blocks",
+              "label": "Blocks"
+            },
+            {
+              "value": "particles",
+              "label": "Particles"
+            },
+            {
+              "value": "spiral",
+              "label": "Spiral"
+            },
+            {
+              "value": "mirror",
+              "label": "Mirror"
+            },
+            {
+              "value": "pulse",
+              "label": "Pulse"
+            },
+            {
+              "value": "dots",
+              "label": "Dot grid"
+            },
+            {
+              "value": "tunnel",
+              "label": "Tunnel"
+            },
+            {
+              "value": "static",
+              "label": "Line"
+            }
+          ]
+        },
+        {
+          "id": "colors",
+          "kind": "select",
+          "label": "Colors",
+          "required": true,
+          "options": [
+            {
+              "value": "candy",
+              "label": "Candy"
+            },
+            {
+              "value": "neon",
+              "label": "Neon"
+            },
+            {
+              "value": "sunset",
+              "label": "Sunset"
+            },
+            {
+              "value": "ocean",
+              "label": "Ocean"
+            },
+            {
+              "value": "mono",
+              "label": "Mono"
+            },
+            {
+              "value": "fire",
+              "label": "Fire"
+            }
+          ]
+        },
+        {
+          "id": "aspect",
+          "kind": "select",
+          "label": "Frame shape",
+          "required": true,
+          "options": [
+            {
+              "value": "16:9",
+              "label": "16:9 YouTube"
+            },
+            {
+              "value": "9:16",
+              "label": "9:16 TikTok, Reels"
+            },
+            {
+              "value": "1:1",
+              "label": "1:1 Square"
+            }
+          ]
         }
+      ],
+      "output": {
+        "label": "Live visual on the viewing window",
+        "description": "A canvas [data-canvas] inside the ink window, redrawn every frame while the song plays, carrying data-style, data-colors and data-ratio; under it the song name, elapsed and total time, and one play/pa"
       },
-      {
-        "id": "style",
-        "kind": "select",
-        "label": "Style",
-        "required": true,
-        "options": [
-          {
-            "value": "bars",
-            "label": "Spectrum bars"
+      "acceptance": [
+        {
+          "id": "drop-and-play",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "wait-for",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "value": "playing",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "expect-audio"
+            },
+            {
+              "do": "expect-canvas-change"
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-play]",
+              "attr": "aria-label",
+              "equals": "Pause"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "0:04"
+            }
+          ],
+          "files": {
+            "song": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
           },
-          {
-            "value": "wave",
-            "label": "Waveform"
+          "steps": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "id": "change-while-playing",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "wait-for",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "value": "playing",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "select",
+              "target": "[name=aspect]",
+              "value": "9:16"
+            },
+            {
+              "do": "select",
+              "target": "[name=style]",
+              "value": "ring"
+            },
+            {
+              "do": "wait",
+              "ms": 500
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-canvas]",
+              "attr": "data-ratio",
+              "equals": "9:16"
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-canvas]",
+              "attr": "data-style",
+              "equals": "ring"
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "equals": "playing"
+            },
+            {
+              "do": "expect-canvas-change"
+            }
+          ],
+          "files": {
+            "song": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
           },
-          {
-            "value": "circle",
-            "label": "Ring"
-          },
-          {
-            "value": "ribbon",
-            "label": "Ribbon"
-          },
-          {
-            "value": "blocks",
-            "label": "Blocks"
-          },
-          {
-            "value": "particles",
-            "label": "Particles"
-          },
-          {
-            "value": "spiral",
-            "label": "Spiral"
-          },
-          {
-            "value": "mirror",
-            "label": "Mirror"
-          },
-          {
-            "value": "pulse",
-            "label": "Pulse"
-          },
-          {
-            "value": "dots",
-            "label": "Dot grid"
-          },
-          {
-            "value": "tunnel",
-            "label": "Tunnel"
-          },
-          {
-            "value": "static",
-            "label": "Line"
-          }
-        ]
-      },
-      {
-        "id": "colors",
-        "kind": "select",
-        "label": "Colors",
-        "required": true,
-        "options": [
-          {
-            "value": "candy",
-            "label": "Candy"
-          },
-          {
-            "value": "neon",
-            "label": "Neon"
-          },
-          {
-            "value": "sunset",
-            "label": "Sunset"
-          },
-          {
-            "value": "ocean",
-            "label": "Ocean"
-          },
-          {
-            "value": "mono",
-            "label": "Mono"
-          },
-          {
-            "value": "fire",
-            "label": "Fire"
-          }
-        ]
-      },
-      {
-        "id": "aspect",
-        "kind": "select",
-        "label": "Frame shape",
-        "required": true,
-        "options": [
-          {
-            "value": "16:9",
-            "label": "16:9 YouTube"
-          },
-          {
-            "value": "9:16",
-            "label": "9:16 TikTok, Reels"
-          },
-          {
-            "value": "1:1",
-            "label": "1:1 Square"
-          }
-        ]
-      }
-    ],
-    "output": {
-      "label": "Live visual on the viewing window",
-      "description": "A canvas [data-canvas] inside the ink window, redrawn every frame while the song plays, carrying data-style, data-colors and data-ratio; under it the song name, elapsed and total time, and one play/pa"
-    },
-    "acceptance": [
-      {
-        "id": "drop-and-play",
-        "given": {},
-        "expect": [],
-        "actions": [
-          {
-            "do": "wait-for",
-            "target": "[data-tool-output]",
-            "attr": "data-state",
-            "value": "playing",
-            "timeoutMs": 8000
-          },
-          {
-            "do": "expect-audio"
-          },
-          {
-            "do": "expect-canvas-change"
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-play]",
-            "attr": "aria-label",
-            "equals": "Pause"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "0:04"
-          }
-        ],
-        "files": {
-          "song": {
-            "name": "shipsite-test-music.wav",
-            "mimeType": "audio/wav",
-            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+          "steps": [
+            "s4"
+          ]
+        },
+        {
+          "id": "pause-and-resume",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "wait-for",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "value": "playing",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "click",
+              "target": "[data-play]"
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "equals": ""
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-play]",
+              "attr": "aria-label",
+              "equals": "Play"
+            },
+            {
+              "do": "click",
+              "target": "[data-play]"
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "equals": ""
+            }
+          ],
+          "files": {
+            "song": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
           }
         },
-        "steps": [
-          "s1",
-          "s2",
-          "s3"
-        ]
-      },
-      {
-        "id": "change-while-playing",
-        "given": {},
-        "expect": [],
-        "actions": [
-          {
-            "do": "wait-for",
-            "target": "[data-tool-output]",
-            "attr": "data-state",
-            "value": "playing",
-            "timeoutMs": 8000
+        {
+          "id": "not-a-song",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "audio file"
+            }
+          ],
+          "actions": [
+            {
+              "do": "wait",
+              "ms": 800
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "equals": "error"
+            }
+          ],
+          "files": {
+            "song": {
+              "name": "notes.txt",
+              "mimeType": "text/plain",
+              "base64": "bm90IG11c2lj"
+            }
           },
-          {
-            "do": "select",
-            "target": "[name=aspect]",
-            "value": "9:16"
-          },
-          {
-            "do": "select",
-            "target": "[name=style]",
-            "value": "ring"
-          },
-          {
-            "do": "wait",
-            "ms": 500
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-canvas]",
-            "attr": "data-ratio",
-            "equals": "9:16"
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-canvas]",
-            "attr": "data-style",
-            "equals": "ring"
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-tool-output]",
-            "attr": "data-state",
-            "equals": "playing"
-          },
-          {
-            "do": "expect-canvas-change"
-          }
-        ],
-        "files": {
-          "song": {
-            "name": "shipsite-test-music.wav",
-            "mimeType": "audio/wav",
-            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
-          }
-        },
-        "steps": [
-          "s4"
-        ]
-      },
-      {
-        "id": "pause-and-resume",
-        "given": {},
-        "expect": [],
-        "actions": [
-          {
-            "do": "wait-for",
-            "target": "[data-tool-output]",
-            "attr": "data-state",
-            "value": "playing",
-            "timeoutMs": 8000
-          },
-          {
-            "do": "click",
-            "target": "[data-play]"
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-tool-output]",
-            "attr": "data-state",
-            "equals": ""
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-play]",
-            "attr": "aria-label",
-            "equals": "Play"
-          },
-          {
-            "do": "click",
-            "target": "[data-play]"
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-tool-output]",
-            "attr": "data-state",
-            "equals": ""
-          }
-        ],
-        "files": {
-          "song": {
-            "name": "shipsite-test-music.wav",
-            "mimeType": "audio/wav",
-            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
-          }
+          "expectedState": "error"
         }
-      },
-      {
-        "id": "not-a-song",
-        "given": {},
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "audio file"
-          }
-        ],
-        "actions": [
-          {
-            "do": "wait",
-            "ms": 800
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-tool-output]",
-            "attr": "data-state",
-            "equals": "error"
-          }
-        ],
-        "files": {
-          "song": {
-            "name": "notes.txt",
-            "mimeType": "text/plain",
-            "base64": "bm90IG11c2lj"
-          }
-        },
-        "expectedState": "error"
-      }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The song is decoded and played by the browser's own Web Audio API in the open tab; nothing is uploaded and no library or server is contacted."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Reads an audio file the visitor drops in, plays it and draws a style-driven, beat-reactive visual on a canvas that updates live when style, colors or aspect ratio change."
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The song is decoded and played by the browser's own Web Audio API in the open tab; nothing is uploaded and no library or server is contacted."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Reads an audio file the visitor drops in, plays it and draws a style-driven, beat-reactive visual on a canvas that updates live when style, colors or aspect ratio change."],"requiresAuth":true,"requiresBilling":false},
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "cf9eb5a8e9ad8398060856dcba998cf543e8a755bc37b36f01eb81a8a098c182",
   "assetPlan": [
-  {
-    "path": "/images/home-release-phone.png",
-    "subject": "A hand holding a phone showing a vertical music video in a bright studio",
-    "purpose": "",
-    "alt": "A hand holding a phone playing a vertical music video in a studio",
-    "source": "https://images.pexels.com/photos/8512599/pexels-photo-8512599.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/person-holding-black-android-smartphone-8512599/",
-    "license": "pexels-license",
-    "attribution": "Big Bag Films via Pexels",
-    "kind": "decorative",
-    "role": "hero-subject",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Small in an ink-edged frame top right of the headline on desktop, hidden on phones"
-  },
-  {
-    "path": "/images/how-it-works-studio.png",
-    "subject": "Hands on a laptop with headphones in a home studio, a waveform on screen",
-    "purpose": "",
-    "alt": "Hands on a laptop in a home studio with a waveform on the screen",
-    "source": "https://images.pexels.com/photos/7096811/pexels-photo-7096811.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/a-person-playing-keyboard-synthesizer-7096811/",
-    "license": "pexels-license",
-    "attribution": "cottonbro studio via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "how-it-works",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Framed photograph beside the four steps, one short caption",
-    "caption": "The song plays in the tab you already have open."
-  },
-  {
-    "path": "/images/limitations-cassette.png",
-    "subject": "A cassette tape with a handwritten label on a desk beside a laptop",
-    "purpose": "",
-    "alt": "A cassette tape with a handwritten label on a desk beside a laptop",
-    "source": "https://images.pexels.com/photos/34435597/pexels-photo-34435597.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/vintage-cassette-tapes-on-a-retro-player-34435597/",
-    "license": "pexels-license",
-    "attribution": "Steph Quernemoen via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "limitations",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Framed photograph beside the titled paragraphs",
-    "caption": "Come with a finished song; the tool draws it as it is."
-  },
-  {
-    "path": "/images/make-yours-reels.png",
-    "subject": "A phone held upright recording a singer in daylight",
-    "purpose": "",
-    "alt": "A hand holding a phone upright, recording a singer in daylight",
-    "source": "https://images.pexels.com/photos/8412351/pexels-photo-8412351.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/a-woman-wearing-a-leather-jacket-and-headphones-singing-8412351/",
-    "license": "pexels-license",
-    "attribution": "ANTONI SHKRABA production via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "make-yours",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "A tall 9:16 crop beside the closing action, echoing the tall window",
-    "shape": "9:16 tall rectangle",
-    "caption": "9:16 is the shape for TikTok, Reels and Shorts."
-  },
-  {
-    "path": "/images/pricing-label-session.png",
-    "subject": "Two people at a desk with studio monitors in a small studio",
-    "purpose": "",
-    "alt": "Two people at a desk with studio monitors in a small studio",
-    "source": "https://images.pexels.com/photos/11044817/pexels-photo-11044817.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/a-two-women-in-the-recording-studio-11044817/",
-    "license": "pexels-license",
-    "attribution": "John Taran via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/pricing/",
-    "sectionId": "plans",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Wide low framed photograph under the plan cards"
-  },
-  {
-    "path": "/images/contact-desk.png",
-    "subject": "A desk with a laptop, headphones and a coffee cup in daylight",
-    "purpose": "",
-    "alt": "A desk with a laptop, headphones and a coffee cup",
-    "source": "https://images.pexels.com/photos/2011258/pexels-photo-2011258.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/green-corded-headphones-beside-blue-and-black-laptop-computer-2011258/",
-    "license": "pexels-license",
-    "attribution": "Samer Daboul via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/contact/",
-    "sectionId": "what-to-write",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Small framed photograph under the what-to-write list"
-  },
-  {
-    "path": "/images/login-devices.png",
-    "subject": "A laptop and a phone side by side on a table",
-    "purpose": "",
-    "alt": "A laptop and a phone side by side on a table",
-    "source": "https://images.pexels.com/photos/5054347/pexels-photo-5054347.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/person-in-blue-long-sleeve-shirt-holding-macbook-pro-5054347/",
-    "license": "pexels-license",
-    "attribution": "cottonbro studio via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/login/",
-    "sectionId": "what-signing-in-gives",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Small framed photograph beside the three account points"
-  },
-  {
-    "path": "/images/account-hard-drive.png",
-    "subject": "A laptop beside a small external drive and a notebook",
-    "purpose": "",
-    "alt": "A laptop beside a small external drive and a notebook",
-    "source": "https://images.pexels.com/photos/5951759/pexels-photo-5951759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/portable-drive-connected-to-laptop-5951759/",
-    "license": "pexels-license",
-    "attribution": "Arina Krasnikova via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/account/",
-    "sectionId": "export-history",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Small framed photograph above the export history"
-  },
-  {
-    "path": "/images/entities/exports.svg",
-    "subject": "Exports a month",
-    "purpose": "",
-    "alt": "Exports a month",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "exports",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/minutes.svg",
-    "subject": "Longest video",
-    "purpose": "",
-    "alt": "Longest video",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "minutes",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/end-card.svg",
-    "subject": "End card",
-    "purpose": "",
-    "alt": "End card",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "end-card",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/quality.svg",
-    "subject": "Picture quality",
-    "purpose": "",
-    "alt": "Picture quality",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "quality",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/shapes.svg",
-    "subject": "Frame shapes",
-    "purpose": "",
-    "alt": "Frame shapes",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "shapes",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/templates.svg",
-    "subject": "Saved templates",
-    "purpose": "",
-    "alt": "Saved templates",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "templates",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/batch.svg",
-    "subject": "Songs queued for export",
-    "purpose": "",
-    "alt": "Songs queued for export",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "batch",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/brand.svg",
-    "subject": "Your logo, fonts and colours",
-    "purpose": "",
-    "alt": "Your logo, fonts and colours",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "brand",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/reexport.svg",
-    "subject": "Free re-export of a song",
-    "purpose": "",
-    "alt": "Free re-export of a song",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "reexport",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cookie-session.svg",
-    "subject": "Session cookie",
-    "purpose": "",
-    "alt": "Session cookie",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cookie-session",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cookie-checkout.svg",
-    "subject": "Checkout cookie",
-    "purpose": "",
-    "alt": "Checkout cookie",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cookie-checkout",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/refund-annual-14.svg",
-    "subject": "Annual plan cancelled within 14 days of purchase and no exports used",
-    "purpose": "",
-    "alt": "Annual plan cancelled within 14 days of purchase and no exports used",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "refund-annual-14",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/refund-duplicate.svg",
-    "subject": "Charge that was made twice for the same plan",
-    "purpose": "",
-    "alt": "Charge that was made twice for the same plan",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "refund-duplicate",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/refund-failed-export.svg",
-    "subject": "Export that failed and produced no video file",
-    "purpose": "",
-    "alt": "Export that failed and produced no video file",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "refund-failed-export",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/refund-monthly-used.svg",
-    "subject": "Monthly plan cancelled after 14 days, or with exports used",
-    "purpose": "",
-    "alt": "Monthly plan cancelled after 14 days, or with exports used",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "refund-monthly-used",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/refund-pass-used.svg",
-    "subject": "One Song Pass with its song already exported",
-    "purpose": "",
-    "alt": "One Song Pass with its song already exported",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "refund-pass-used",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/export-file.svg",
-    "subject": "File",
-    "purpose": "",
-    "alt": "File",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "export-file",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/export-style.svg",
-    "subject": "Visual style",
-    "purpose": "",
-    "alt": "Visual style",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "export-style",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/export-ratio.svg",
-    "subject": "Aspect ratio",
-    "purpose": "",
-    "alt": "Aspect ratio",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "export-ratio",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/export-background.svg",
-    "subject": "Background",
-    "purpose": "",
-    "alt": "Background",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "export-background",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/export-length.svg",
-    "subject": "Length",
-    "purpose": "",
-    "alt": "Length",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "export-length",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/home-release-phone.png",
+      "subject": "A hand holding a phone showing a vertical music video in a bright studio",
+      "purpose": "",
+      "alt": "A hand holding a phone playing a vertical music video in a studio",
+      "source": "https://images.pexels.com/photos/8512599/pexels-photo-8512599.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/person-holding-black-android-smartphone-8512599/",
+      "license": "pexels-license",
+      "attribution": "Big Bag Films via Pexels",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Small in an ink-edged frame top right of the headline on desktop, hidden on phones"
+    },
+    {
+      "path": "/images/how-it-works-studio.png",
+      "subject": "Hands on a laptop with headphones in a home studio, a waveform on screen",
+      "purpose": "",
+      "alt": "Hands on a laptop in a home studio with a waveform on the screen",
+      "source": "https://images.pexels.com/photos/7096811/pexels-photo-7096811.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-person-playing-keyboard-synthesizer-7096811/",
+      "license": "pexels-license",
+      "attribution": "cottonbro studio via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "how-it-works",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Framed photograph beside the four steps, one short caption",
+      "caption": "The song plays in the tab you already have open."
+    },
+    {
+      "path": "/images/limitations-cassette.png",
+      "subject": "A cassette tape with a handwritten label on a desk beside a laptop",
+      "purpose": "",
+      "alt": "A cassette tape with a handwritten label on a desk beside a laptop",
+      "source": "https://images.pexels.com/photos/34435597/pexels-photo-34435597.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/vintage-cassette-tapes-on-a-retro-player-34435597/",
+      "license": "pexels-license",
+      "attribution": "Steph Quernemoen via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "limitations",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Framed photograph beside the titled paragraphs",
+      "caption": "Come with a finished song; the tool draws it as it is."
+    },
+    {
+      "path": "/images/make-yours-reels.png",
+      "subject": "A phone held upright recording a singer in daylight",
+      "purpose": "",
+      "alt": "A hand holding a phone upright, recording a singer in daylight",
+      "source": "https://images.pexels.com/photos/8412351/pexels-photo-8412351.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-woman-wearing-a-leather-jacket-and-headphones-singing-8412351/",
+      "license": "pexels-license",
+      "attribution": "ANTONI SHKRABA production via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "make-yours",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "A tall 9:16 crop beside the closing action, echoing the tall window",
+      "shape": "9:16 tall rectangle",
+      "caption": "9:16 is the shape for TikTok, Reels and Shorts."
+    },
+    {
+      "path": "/images/pricing-label-session.png",
+      "subject": "Two people at a desk with studio monitors in a small studio",
+      "purpose": "",
+      "alt": "Two people at a desk with studio monitors in a small studio",
+      "source": "https://images.pexels.com/photos/11044817/pexels-photo-11044817.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-two-women-in-the-recording-studio-11044817/",
+      "license": "pexels-license",
+      "attribution": "John Taran via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/pricing/",
+      "sectionId": "plans",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Wide low framed photograph under the plan cards"
+    },
+    {
+      "path": "/images/contact-desk.png",
+      "subject": "A desk with a laptop, headphones and a coffee cup in daylight",
+      "purpose": "",
+      "alt": "A desk with a laptop, headphones and a coffee cup",
+      "source": "https://images.pexels.com/photos/2011258/pexels-photo-2011258.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/green-corded-headphones-beside-blue-and-black-laptop-computer-2011258/",
+      "license": "pexels-license",
+      "attribution": "Samer Daboul via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/contact/",
+      "sectionId": "what-to-write",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Small framed photograph under the what-to-write list"
+    },
+    {
+      "path": "/images/login-devices.png",
+      "subject": "A laptop and a phone side by side on a table",
+      "purpose": "",
+      "alt": "A laptop and a phone side by side on a table",
+      "source": "https://images.pexels.com/photos/5054347/pexels-photo-5054347.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/person-in-blue-long-sleeve-shirt-holding-macbook-pro-5054347/",
+      "license": "pexels-license",
+      "attribution": "cottonbro studio via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/login/",
+      "sectionId": "what-signing-in-gives",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Small framed photograph beside the three account points"
+    },
+    {
+      "path": "/images/account-hard-drive.png",
+      "subject": "A laptop beside a small external drive and a notebook",
+      "purpose": "",
+      "alt": "A laptop beside a small external drive and a notebook",
+      "source": "https://images.pexels.com/photos/5951759/pexels-photo-5951759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/portable-drive-connected-to-laptop-5951759/",
+      "license": "pexels-license",
+      "attribution": "Arina Krasnikova via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/account/",
+      "sectionId": "export-history",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Small framed photograph above the export history"
+    },
+    {
+      "path": "/images/entities/exports.svg",
+      "subject": "Exports a month",
+      "purpose": "",
+      "alt": "Exports a month",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "exports",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/minutes.svg",
+      "subject": "Longest video",
+      "purpose": "",
+      "alt": "Longest video",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "minutes",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/end-card.svg",
+      "subject": "End card",
+      "purpose": "",
+      "alt": "End card",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "end-card",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/quality.svg",
+      "subject": "Picture quality",
+      "purpose": "",
+      "alt": "Picture quality",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "quality",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/shapes.svg",
+      "subject": "Frame shapes",
+      "purpose": "",
+      "alt": "Frame shapes",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "shapes",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/templates.svg",
+      "subject": "Saved templates",
+      "purpose": "",
+      "alt": "Saved templates",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "templates",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/batch.svg",
+      "subject": "Songs queued for export",
+      "purpose": "",
+      "alt": "Songs queued for export",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "batch",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/brand.svg",
+      "subject": "Your logo, fonts and colours",
+      "purpose": "",
+      "alt": "Your logo, fonts and colours",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "brand",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/reexport.svg",
+      "subject": "Free re-export of a song",
+      "purpose": "",
+      "alt": "Free re-export of a song",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "reexport",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cookie-session.svg",
+      "subject": "Session cookie",
+      "purpose": "",
+      "alt": "Session cookie",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cookie-session",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cookie-checkout.svg",
+      "subject": "Checkout cookie",
+      "purpose": "",
+      "alt": "Checkout cookie",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cookie-checkout",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/refund-annual-14.svg",
+      "subject": "Annual plan cancelled within 14 days of purchase and no exports used",
+      "purpose": "",
+      "alt": "Annual plan cancelled within 14 days of purchase and no exports used",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "refund-annual-14",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/refund-duplicate.svg",
+      "subject": "Charge that was made twice for the same plan",
+      "purpose": "",
+      "alt": "Charge that was made twice for the same plan",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "refund-duplicate",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/refund-failed-export.svg",
+      "subject": "Export that failed and produced no video file",
+      "purpose": "",
+      "alt": "Export that failed and produced no video file",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "refund-failed-export",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/refund-monthly-used.svg",
+      "subject": "Monthly plan cancelled after 14 days, or with exports used",
+      "purpose": "",
+      "alt": "Monthly plan cancelled after 14 days, or with exports used",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "refund-monthly-used",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/refund-pass-used.svg",
+      "subject": "One Song Pass with its song already exported",
+      "purpose": "",
+      "alt": "One Song Pass with its song already exported",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "refund-pass-used",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/export-file.svg",
+      "subject": "File",
+      "purpose": "",
+      "alt": "File",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "export-file",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/export-style.svg",
+      "subject": "Visual style",
+      "purpose": "",
+      "alt": "Visual style",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "export-style",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/export-ratio.svg",
+      "subject": "Aspect ratio",
+      "purpose": "",
+      "alt": "Aspect ratio",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "export-ratio",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/export-background.svg",
+      "subject": "Background",
+      "purpose": "",
+      "alt": "Background",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "export-background",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/export-length.svg",
+      "subject": "Length",
+      "purpose": "",
+      "alt": "Length",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "export-length",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": "[read earlier in this turn and set aside: the css you sent to check_design, 3267 characters. You read it in an earlier round of this turn; read_output(\"t3.4.args\") reads it again, and read_file reads a file as it is now]",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "visualizer"
+    "executableCapabilityIds": [
+      "visualizer"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Syne:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Syne:wght@400;700&display=swap"],
   "ogImage": "/images/home-release-phone.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Product",
-    "links": [
-      {
-        "label": "Visualizer",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      }
-    ]
-  },
-  {
-    "title": "Help",
-    "links": [
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      },
-      {
-        "label": "Refunds",
-        "href": "/refund/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      }
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Visualizer",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Help",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Refunds",
+          "href": "/refund/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Audio Visualizer is an independent site run by its owner and is not affiliated with TikTok, Instagram, Meta or YouTube, which are trademarks of their own companies. Your song stays on your device; you are responsible for having the right to post a video with it.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
     ]
   }
-],
-  "footerNote": "Audio Visualizer is an independent site run by its owner and is not affiliated with TikTok, Instagram, Meta or YouTube, which are trademarks of their own companies. Your song stays on your device; you are responsible for having the right to post a video with it."
 }

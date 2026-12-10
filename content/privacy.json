@@ -35,6 +35,21 @@
       ]
     },
     {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as the export setting chosen and whether it succeeded), with no song name, audio content or account attached. These summaries are kept for at most 12 months, then deleted. Because no file is stored, nothing of your audio can be retrieved, and you can ask for any record linked to you to be corrected or deleted through the [contact form](/contact/).",
+      "items": [
+        {
+          "title": "Local processing, no upload",
+          "body": "Your audio is decoded, analysed and rendered by your own browser. It is never sent to the site's server or to any third party, and closing or refreshing the page discards it."
+        },
+        {
+          "title": "Anonymous job summary",
+          "body": "A summary without your audio, its file name or any account detail may be counted to keep the tool working (for example, which export size failed). It cannot identify you or your song."
+        }
+      ]
+    },
+    {
       "id": "your-rights",
       "title": "Your choices and rights",
       "body": "You can ask what the site holds about you, have it corrected, or have it deleted. Requests go through the [contact form](/contact/) with your account email.",

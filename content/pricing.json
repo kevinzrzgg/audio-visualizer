@@ -7,47 +7,7 @@
     {
       "label": "Start free",
       "href": "/",
-      "primary": false
-    },
-    {
-      "label": "Get Pro",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Pro billed yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-annual",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Studio",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "studio",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Studio billed yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "studio-annual",
-      "provider": "stripe"
-    },
-    {
-      "label": "Buy One Song Pass",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "one-song-pass",
-      "provider": "stripe"
+      "primary": true
     }
   ],
   "sections": [
@@ -62,23 +22,28 @@
         },
         {
           "title": "Pro, monthly (Recommended)",
-          "body": "$1 for your first month, for new customers only. Then $7.99 a month. Cancel anytime.\n\nFor independent artists and small podcasts releasing a song or two a month: clean videos with no end card, ready to post. Save your styles as templates and reuse them next release."
+          "body": "$1 for your first month, for new customers only. Then $7.99 a month. Cancel anytime.\n\nFor independent artists and small podcasts releasing a song or two a month: clean videos with no end card, ready to post. Save your styles as templates and reuse them next release.",
+          "cta": "Coming soon"
         },
         {
           "title": "Pro, yearly",
-          "body": "$6.67 a month, save 17%, billed $79.99 yearly.\n\nThe same plan as monthly Pro for artists who already release regularly."
+          "body": "$6.67 a month, save 17%, billed $79.99 yearly.\n\nThe same plan as monthly Pro for artists who already release regularly.",
+          "cta": "Coming soon"
         },
         {
           "title": "Studio, monthly",
-          "body": "$15.99 a month.\n\nFor small labels and anyone making videos for other artists: turn a whole release batch into videos in one sitting, with your logo, fonts and colours on every video."
+          "body": "$15.99 a month.\n\nFor small labels and anyone making videos for other artists: turn a whole release batch into videos in one sitting, with your logo, fonts and colours on every video.",
+          "cta": "Coming soon"
         },
         {
           "title": "Studio, yearly",
-          "body": "$13.33 a month, save 17%, billed $159.99 yearly.\n\nThe same plan as monthly Studio for labels that release all year."
+          "body": "$13.33 a month, save 17%, billed $159.99 yearly.\n\nThe same plan as monthly Studio for labels that release all year.",
+          "cta": "Coming soon"
         },
         {
           "title": "One Song Pass",
-          "body": "$4.99 once.\n\nFor a single release when you would rather not subscribe: one clean video of one song, with every style and template open to you."
+          "body": "$4.99 once.\n\nFor a single release when you would rather not subscribe: one clean video of one song, with every style and template open to you.",
+          "cta": "Coming soon"
         }
       ]
     },
@@ -206,7 +171,7 @@
     {
       "id": "assurance",
       "title": "Assurance",
-      "body": "Secure checkout. Cancel anytime."
+      "body": "Paid plans are not on sale yet. When they arrive you can cancel anytime from your account."
     }
   ],
   "faq": [

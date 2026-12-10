@@ -110,10 +110,26 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+import { handleContact } from "./backend/contact.mjs";
+
+function withSecurityHeaders(response, request, env) {
+  const preview = env.SHIPSITE_ENVIRONMENT === "preview";
+  response.headers.set("Content-Security-Policy", `base-uri 'self'; object-src 'none'; frame-ancestors ${preview ? "https://shipsite.ai https://www.shipsite.ai" : "'none'"}`);
+  response.headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
+  response.headers.set("X-Content-Type-Options", "nosniff");
+  if (!preview) response.headers.set("X-Frame-Options", "DENY");
+  response.headers.set("Referrer-Policy", referrerPolicyFor(request.url));
+  return response;
+}
+
 export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    if (new URL(request.url).pathname === "/api/contact") {
+      const contact = await handleContact(request, env);
+      return withSecurityHeaders(contact, request, env);
+    }
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
