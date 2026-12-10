@@ -1,0 +1,68 @@
+{
+  "title": "Cookie Policy | Audio Visualizer",
+  "description": "Which cookies Audio Visualizer sets: a sign-in session cookie and a checkout status cookie, how long each lasts, and why there are no advertising or tracking cookies on the site.",
+  "h1": "Audio Visualizer cookie policy",
+  "heroText": "Audio Visualizer sets very few cookies and none for advertising. A cookie is a small file a site stores in your browser to remember you between pages. Here they exist only to keep you signed in and to confirm a payment.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cookies-set",
+      "title": "Cookies the site sets",
+      "body": "Both cookies appear only after you sign in or buy a plan. A visitor who only uses the free tool gets neither.",
+      "table": {
+        "caption": "Cookies set by Audio Visualizer",
+        "columns": [
+          "Cookie",
+          "Purpose",
+          "Set when",
+          "Duration"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Session cookie",
+              "Keeps you signed in to your account",
+              "You sign in",
+              "Erased when you close the browser, or after a month of inactivity"
+            ],
+            "status": "working",
+            "recordKey": "cookie-session",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "Checkout cookie",
+              "Links a finished payment to your account",
+              "You return from checkout",
+              "Erased after one hour"
+            ],
+            "status": "working",
+            "recordKey": "cookie-checkout",
+            "observedAt": "2026-12-10"
+          }
+        ],
+        "lastCheckedAt": "2026-12-10"
+      }
+    },
+    {
+      "id": "what-is-not-set",
+      "title": "What the site does not set",
+      "body": "There are no advertising cookies, no cross-site trackers and no third-party analytics on Audio Visualizer. Whether spectrum bars on screen follow your song is decided by your browser and leaves no trace on other sites."
+    },
+    {
+      "id": "controlling-cookies",
+      "title": "Controlling cookies",
+      "body": "Your browser can block or delete cookies in its privacy settings. Blocking the session cookie keeps the free tool working but signs you out of your account each time you leave, and blocking the checkout cookie may leave a paid plan unattached; write through the [contact form](/contact/) and it will be fixed. Stripe sets its own cookies during checkout under its own policy."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

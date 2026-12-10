@@ -1,0 +1,62 @@
+{
+  "title": "Privacy Policy | Audio Visualizer",
+  "description": "What Audio Visualizer collects: the audio you load for a paid export, your account email, plan details and Stripe payment status. What is never done with it, and how to ask for a copy or deletion.",
+  "h1": "Audio Visualizer privacy policy",
+  "heroText": "This policy says what the site collects when you make a music video, what it does with it, and how to get it removed. The short version: the free tool runs in your browser and your audio file is not uploaded. Signing in stores an email address; buying a plan stores payment status, never card details.",
+  "ctas": [
+    {
+      "label": "Make a video",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-collected",
+      "title": "What is collected",
+      "body": "Collection depends on what you do on the site. Nothing is gathered in the background while you only visit and read.",
+      "items": [
+        {
+          "title": "Using the free tool",
+          "body": "Your audio file is read and played by the page in your browser. It is not uploaded or stored by the site, and no record of the song is kept."
+        },
+        {
+          "title": "Creating an account",
+          "body": "Your email address and a sign-in record, plus the plan attached to the account and a count of exports made this month."
+        },
+        {
+          "title": "Buying a plan",
+          "body": "Checkout is handled by Stripe. Audio Visualizer receives the amount, the date, whether the payment succeeded and your billing email. Card numbers go to Stripe and are never stored here."
+        },
+        {
+          "title": "Rendering an export",
+          "body": "The audio you send for a paid export is used to render your video. It is not used for any other purpose: not for advertising, not to train models, not shared or sold."
+        }
+      ]
+    },
+    {
+      "id": "your-rights",
+      "title": "Your choices and rights",
+      "body": "You can ask what the site holds about you, have it corrected, or have it deleted. Requests go through the [contact form](/contact/) with your account email.",
+      "items": [
+        {
+          "title": "Deleting your account",
+          "body": "Deletion removes your email address, your plan record and your export history. An active subscription is cancelled first; the [refund policy](/refund/) explains when a recent payment can be returned."
+        },
+        {
+          "title": "Stopping marketing email",
+          "body": "Every email the site sends about plans has a one-click unsubscribe link. Receipts and account messages are not marketing and continue while you have an account."
+        }
+      ]
+    },
+    {
+      "id": "who-is-responsible",
+      "title": "Who is responsible and when this changes",
+      "body": "Audio Visualizer is an independent site run by its owner. This policy was last updated on 10 December 2026; if collection changes, the date changes with it and the [cookie policy](/cookies/) is updated alongside."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

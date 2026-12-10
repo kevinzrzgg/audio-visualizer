@@ -1,0 +1,180 @@
+{
+  "title": "Audio Visualizer – Free Music Visualizer Online",
+  "description": "Free audio visualizer online. Drop in a song, press play and watch a beat-reactive waveform follow it live in your browser. No sign-in, no upload, no watermark.",
+  "h1": "Audio Visualizer: watch your song move",
+  "heroText": "Drop in a song and press play. This free audio visualizer draws a beat-reactive picture that follows every kick and snare, live in your browser. Your file stays on your device, you need no account, and nothing is laid over the picture: no watermark.",
+  "ctas": [
+    {
+      "label": "Visualize a song now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what the plans add",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the picture follows your song",
+      "body": "The song plays, the browser listens to it, and a style turns what it hears into a moving shape. Nothing waits on a server.",
+      "steps": [
+        {
+          "title": "Open a file from your device",
+          "body": "Drop in an audio file. It loads in the tab you already have open and plays from there."
+        },
+        {
+          "title": "Press play",
+          "body": "The browser's built-in sound tools, the Web Audio API, read the playing audio many times a second and split it into low, mid and high frequencies and a loudness curve. This is the method described in the [Web Audio API visualization guide](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Visualizations_with_Web_Audio_API)."
+        },
+        {
+          "title": "Watch it draw",
+          "body": "With every frame the style turns those readings into a sound wave line, jumping spectrum bars or a pulsing shape. The canvas redraws as long as the song plays, using the audio handling every current browser ships, as documented in the [Web Audio API reference](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)."
+        },
+        {
+          "title": "Change the look while it plays",
+          "body": "Switch the style, the colours or the shape of the frame at any moment. The preview updates at once and the song keeps playing, so you hear the drop in the exact look you are testing."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "What this page does not do",
+      "body": "This page plays your song and draws the picture live. Turning that picture into a video file is covered by the [plans](/pricing/).",
+      "items": [
+        {
+          "title": "No editing timeline",
+          "body": "It does not cut, trim or arrange clips. Come with a finished song and leave with a picture for it."
+        },
+        {
+          "title": "Files, not links",
+          "body": "It reads an audio file from your device. It does not sign in to a streaming service or open a song from a share link."
+        },
+        {
+          "title": "Loud and quiet, not meaning",
+          "body": "The picture follows volume and frequency. It does not recognise a chorus, a song title or an artist."
+        },
+        {
+          "title": "Your song is yours",
+          "body": "Nothing is uploaded, so no copy of your track sits on a server. What the site does keep is listed in the [privacy policy](/privacy/)."
+        },
+        {
+          "title": "If a result looks wrong",
+          "body": "Tell us the song, the style and what you expected to see through the [contact form](/contact/)."
+        }
+      ]
+    },
+    {
+      "id": "make-yours",
+      "title": "Ready to see your song move?",
+      "body": "Drop in a track and the picture starts with the first note."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is an audio visualizer?",
+      "answer": "A program that turns sound into a moving picture. It reads the loudness and the low, mid and high frequencies of a song many times a second, then draws them as lines, bars or shapes that change in time with the music."
+    },
+    {
+      "question": "Is it free, and is there a watermark?",
+      "answer": "Yes, it is free and no watermark is drawn. The picture is shown whole, with no logo or text over it. The preview needs no sign-in."
+    },
+    {
+      "question": "What is the difference between a waveform and spectrum bars?",
+      "answer": "A waveform is one long line showing how loud the song is from start to finish. Spectrum bars show the mix of bass, mids and highs at the instant you are hearing, as bars that rise and fall with each beat."
+    },
+    {
+      "question": "Which frame shape fits each platform?",
+      "answer": "Use 9:16 for TikTok, Reels and Shorts, 16:9 for YouTube, and 1:1 for a square post in a feed. The aspect ratio you choose sets the shape of the picture on this page."
+    },
+    {
+      "question": "Do I need to install anything?",
+      "answer": "No. It runs in the browser tab you already have open, with no app to install and no plugin to enable."
+    },
+    {
+      "question": "Does it work with a podcast or a voice recording?",
+      "answer": "Yes. Anything you can play as an audio file works, including a podcast episode, a voice memo or a DJ set. Speech usually gives a steadier picture than a full mix."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "name": "Audio Visualizer",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#app",
+        "name": "Audio Visualizer",
+        "url": "https://site.example/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web browser",
+        "description": "Free audio visualizer that draws a beat-reactive picture for a song, live in the browser.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is an audio visualizer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A program that turns sound into a moving picture. It reads the loudness and the low, mid and high frequencies of a song many times a second, then draws them as lines, bars or shapes that change in time with the music."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it free, and is there a watermark?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, it is free and no watermark is drawn. The picture is shown whole, with no logo or text over it. The preview needs no sign-in."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between a waveform and spectrum bars?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A waveform is one long line showing how loud the song is from start to finish. Spectrum bars show the mix of bass, mids and highs at the instant you are hearing, as bars that rise and fall with each beat."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which frame shape fits each platform?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use 9:16 for TikTok, Reels and Shorts, 16:9 for YouTube, and 1:1 for a square post in a feed. The aspect ratio you choose sets the shape of the picture on this page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to install anything?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It runs in the browser tab you already have open, with no app to install and no plugin to enable."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work with a podcast or a voice recording?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Anything you can play as an audio file works, including a podcast episode, a voice memo or a DJ set. Speech usually gives a steadier picture than a full mix."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "title": "Audio Visualizer Pricing: Free, Pro, Studio & One Song Pass",
+  "description": "Audio Visualizer pricing: start free, then Pro from $1 for your first month and $7.99 a month, Studio for release batches, or a One Song Pass with nothing that renews.",
+  "h1": "Audio Visualizer pricing",
+  "heroText": "These plans are for musicians, producers, podcasters and small labels who want a video ready to post each time they release something. Watching your song react is free on the [visualizer](/). The plans are for the finished video file.",
+  "ctas": [
+    {
+      "label": "Start free",
+      "href": "/",
+      "primary": false
+    },
+    {
+      "label": "Get Pro",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Pro billed yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Studio",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Studio billed yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "Buy One Song Pass",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "one-song-pass",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Choose how often you release",
+      "body": "Pro is the plan for a new song every few weeks. Studio is for a whole release batch, and One Song Pass is for the one track you put out this year.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "For a first video or an occasional one. See your song react the moment you drop it in, then export a video with sound. No sign-in, no upload."
+        },
+        {
+          "title": "Pro, monthly (Recommended)",
+          "body": "$1 for your first month, for new customers only. Then $7.99 a month. Cancel anytime.\n\nFor independent artists and small podcasts releasing a song or two a month: clean videos with no end card, ready to post. Save your styles as templates and reuse them next release."
+        },
+        {
+          "title": "Pro, yearly",
+          "body": "$6.67 a month, save 17%, billed $79.99 yearly.\n\nThe same plan as monthly Pro for artists who already release regularly."
+        },
+        {
+          "title": "Studio, monthly",
+          "body": "$15.99 a month.\n\nFor small labels and anyone making videos for other artists: turn a whole release batch into videos in one sitting, with your logo, fonts and colours on every video."
+        },
+        {
+          "title": "Studio, yearly",
+          "body": "$13.33 a month, save 17%, billed $159.99 yearly.\n\nThe same plan as monthly Studio for labels that release all year."
+        },
+        {
+          "title": "One Song Pass",
+          "body": "$4.99 once.\n\nFor a single release when you would rather not subscribe: one clean video of one song, with every style and template open to you."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What changes from plan to plan",
+      "body": "These rows are the differences between the plans.",
+      "table": {
+        "caption": "Audio Visualizer plans compared",
+        "columns": [
+          "Free",
+          "Pro",
+          "Studio",
+          "One Song Pass"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Exports a month",
+              "10",
+              "30",
+              "30"
+            ],
+            "status": "working",
+            "recordKey": "exports",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "Longest video",
+              "10 minutes",
+              "20 minutes (10 on phones)",
+              "20 minutes (10 on phones)"
+            ],
+            "status": "working",
+            "recordKey": "minutes",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "End card",
+              "3 seconds",
+              "None",
+              "None"
+            ],
+            "status": "working",
+            "recordKey": "end-card",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "Picture quality",
+              "1080p at 30 fps",
+              "4K at 60 fps on desktop Chrome and Edge",
+              "4K at 60 fps on desktop Chrome and Edge"
+            ],
+            "status": "working",
+            "recordKey": "quality",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "Frame shapes",
+              "16:9, 9:16, 1:1",
+              "16:9, 9:16, 1:1, 4:5",
+              "16:9, 9:16, 1:1, 4:5"
+            ],
+            "status": "working",
+            "recordKey": "shapes",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "Saved templates",
+              "Not included",
+              "Yes",
+              "Yes, including client work"
+            ],
+            "status": "working",
+            "recordKey": "templates",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "Songs queued for export",
+              "1 at a time",
+              "1 at a time",
+              "Up to 10"
+            ],
+            "status": "working",
+            "recordKey": "batch",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "Your logo, fonts and colours",
+              "Not included",
+              "Not included",
+              "Yes"
+            ],
+            "status": "working",
+            "recordKey": "brand",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "Free re-export of a song",
+              "Not included",
+              "30 days",
+              "Not included"
+            ],
+            "status": "working",
+            "recordKey": "reexport",
+            "observedAt": "2026-12-10"
+          }
+        ],
+        "lastCheckedAt": "2026-12-10"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "How you are charged, how you stop, and where refunds are decided."
+    },
+    {
+      "id": "assurance",
+      "title": "Assurance",
+      "body": "Secure checkout. Cancel anytime."
+    }
+  ],
+  "faq": [
+    {
+      "question": "When is my card charged?",
+      "answer": "At checkout for the first period, then on the same date each month or each year until you cancel. A new Pro customer pays the first-month price shown on the card, and the regular price from the second month on."
+    },
+    {
+      "question": "How do I cancel?",
+      "answer": "Cancel from your [account](/account/) or write through the [contact form](/contact/). You keep the plan's exports until the period you paid for ends, and nothing is charged after that."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "That is decided by the [refund policy](/refund/), which says which purchases qualify and how long the money takes. If a paid export did not work, include the song length, your browser and your plan in the message."
+    },
+    {
+      "question": "Does One Song Pass renew?",
+      "answer": "No. It is one payment for one song, and nothing is charged again afterwards."
+    },
+    {
+      "question": "Do I need an account?",
+      "answer": "The free plan needs no sign-in. Paid plans need an account, so your plan, your saved templates and the exports you have left are there when you come back."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Audio Visualizer",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Pricing",
+        "item": "https://site.example/pricing/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Contact Audio Visualizer | Send a Question or Report a Problem",
+  "description": "Write to Audio Visualizer through the contact form: report a wrong result, ask for a feature, or get help with a plan, a bill or your data. What to include, and when to expect a reply.",
+  "h1": "Contact Audio Visualizer",
+  "heroText": "Use the form on this page to write to the person who runs Audio Visualizer. Messages land in the site's own inbox and are read in order, on working days. Most messages get an answer within two working days.",
+  "ctas": [
+    {
+      "label": "Back to the visualizer",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "One kind of message per form entry helps it reach the right answer the first time. These are the four we can act on.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Send the name of the visual style, the colors, the aspect ratio and the browser you used, plus a screenshot of what you saw and a sentence on what you expected. If the music visualizer missed a beat or froze, say roughly where in the song it happened."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Describe the video you wanted to make and where the tool stopped you, for example an export size, a spectrum bars layout or a song length. Say what you use the video for."
+        },
+        {
+          "title": "A plan or a bill",
+          "body": "Include the email address you paid with and the date of the charge. Questions about cancelling or getting money back are covered by the [refund policy](/refund/), and what each plan includes is on the [pricing page](/pricing/)."
+        },
+        {
+          "title": "Your data",
+          "body": "Ask for a copy of what the site holds about you, or ask for it to be deleted. Send the email address of your account so the request can be matched."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What we cannot help with",
+      "body": "Some requests fall outside what a small tool site can do, and it is fair to say so before you spend time writing.",
+      "items": [
+        {
+          "title": "Permission to use a song",
+          "body": "Audio Visualizer does not own or license music. Whether you may post a video with a track depends on your agreement with its rights holders."
+        },
+        {
+          "title": "Mixing or mastering",
+          "body": "The tool draws a picture of your audio as it is. It does not change the sound, so requests to fix a rough mix or a loud master go to an audio engineer."
+        },
+        {
+          "title": "Installing on another site",
+          "body": "The tool runs on this site only and is not available as a download, a plugin or code to embed elsewhere."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage"
+  }
+}

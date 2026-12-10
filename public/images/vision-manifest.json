@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-10T03:50:01.789Z",
+  "assets": {
+    "/images/account-hard-drive.png": {
+      "path": "/images/account-hard-drive.png",
+      "width": 1880,
+      "height": 1255,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#292824",
+        "#231c15",
+        "#968e84",
+        "#352e27",
+        "#b4a89b"
+      ],
+      "contentDescription": "Close-up of a laptop keyboard beside a brushed-metal external drive, a notebook, a pen and a portable fan on a dark wood desk.",
+      "subjectTags": [
+        "laptop",
+        "hard drive",
+        "notebook",
+        "desk",
+        "cables"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-10T03:50:01.789Z",
+      "sourceEtag": "c4bca4b866c56e6be3f46641d1124fb7"
+    },
+    "/images/contact-desk.png": {
+      "path": "/images/contact-desk.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#2a2b2c",
+        "#383938",
+        "#414345",
+        "#616355",
+        "#959178"
+      ],
+      "contentDescription": "A laptop, bright green headphones, a gaming mouse and a clay pot on a heart-patterned tablecloth in an outdoor setting.",
+      "subjectTags": [
+        "laptop",
+        "headphones",
+        "desk",
+        "outdoor",
+        "workspace"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "hero-subject"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-10T03:50:01.789Z",
+      "sourceEtag": "42b188d47535da2af194bf6660ac0e99"
+    },
+    "/images/home-release-phone.png": {
+      "path": "/images/home-release-phone.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#170a1b",
+        "#281748",
+        "#0e0919",
+        "#06080e",
+        "#24162c"
+      ],
+      "contentDescription": "Hands holding a smartphone horizontally filming a band on stage under purple and blue neon lights; the band appears sharp on the phone screen, the background is blurred.",
+      "subjectTags": [
+        "phone",
+        "band",
+        "concert",
+        "neon",
+        "filming",
+        "music"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-10T03:50:01.789Z",
+      "sourceEtag": "a8db190d5f08ce33b8c8321f989d962d"
+    },
+    "/images/how-it-works-studio.png": {
+      "path": "/images/how-it-works-studio.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#797976",
+        "#1b140c",
+        "#494844",
+        "#21160e",
+        "#090908"
+      ],
+      "contentDescription": "A person at a home studio desk playing a MIDI keyboard controller; a laptop shows audio software with colored tracks, headphones and sheet music nearby.",
+      "subjectTags": [
+        "music production",
+        "laptop",
+        "midi keyboard",
+        "headphones",
+        "home studio",
+        "waveform"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "hero-subject"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-10T03:50:01.789Z",
+      "sourceEtag": "d43151d58dd305eaead686f4fde59c89"
+    },
+    "/images/limitations-cassette.png": {
+      "path": "/images/limitations-cassette.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#89846a",
+        "#797762",
+        "#544a39",
+        "#898976",
+        "#6a5a38"
+      ],
+      "contentDescription": "Several vintage cassette tapes with typewritten broadcast labels scattered over a gray cassette deck, sepia-toned photograph.",
+      "subjectTags": [
+        "cassette",
+        "vintage",
+        "audio",
+        "retro",
+        "labels",
+        "tape deck"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 78,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "decorative-texture"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-10T03:50:01.789Z",
+      "sourceEtag": "7284776d3db3d6c452ea9ac73a6555a4"
+    },
+    "/images/login-devices.png": {
+      "path": "/images/login-devices.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#040507",
+        "#020712",
+        "#18181b",
+        "#646868",
+        "#84888b"
+      ],
+      "contentDescription": "A person in a denim jacket uses a smartphone next to an open laptop on a speckled round table.",
+      "subjectTags": [
+        "laptop",
+        "phone",
+        "hands",
+        "table",
+        "workspace"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "hero-subject"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-10T03:50:01.789Z",
+      "sourceEtag": "3d7a4b1d473a5ffc8cd2eaa643e62499"
+    },
+    "/images/make-yours-reels.png": {
+      "path": "/images/make-yours-reels.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#f4e6e5",
+        "#574846",
+        "#3d3536",
+        "#ebdcdb",
+        "#665453"
+      ],
+      "contentDescription": "A young woman wearing headphones sings into a studio condenser microphone with pop filter, against a plain light background.",
+      "subjectTags": [
+        "singer",
+        "microphone",
+        "headphones",
+        "recording",
+        "vocalist",
+        "studio"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 83,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-10T03:50:01.789Z",
+      "sourceEtag": "be06bee5e33b3adc8d0c0ec292b83251"
+    },
+    "/images/pricing-label-session.png": {
+      "path": "/images/pricing-label-session.png",
+      "width": 1880,
+      "height": 1251,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#5a544b",
+        "#585956",
+        "#1a1913",
+        "#24231d",
+        "#12120c"
+      ],
+      "contentDescription": "Two women sit behind a studio window with a microphone; monitors, a speaker and a blurred studio desk fill the foreground.",
+      "subjectTags": [
+        "studio",
+        "recording",
+        "people",
+        "microphone",
+        "monitors"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 78,
+      "suitableRoles": [
+        "section-media",
+        "atmospheric-background",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-10T03:50:01.789Z",
+      "sourceEtag": "3f5f280e328e0d364a734a39cdc7b6f4"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-10T03:50:01.789Z"
+  }
+}

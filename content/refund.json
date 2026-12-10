@@ -1,0 +1,99 @@
+{
+  "title": "Refund Policy | Audio Visualizer",
+  "description": "How refunds work at Audio Visualizer: subscriptions cancelled anytime, a full refund on an annual plan within 14 days, and why a used one-time pass is not returned.",
+  "h1": "Audio Visualizer refund policy",
+  "heroText": "Plans can be cancelled anytime from your account page, and cancelling stops the next charge rather than ending the plan at once. If something went wrong with a payment, write through the contact form with the email you paid with.",
+  "ctas": [
+    {
+      "label": "Contact support",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling a plan",
+      "body": "A monthly or yearly subscription renews at the end of its period unless cancelled. After cancelling you keep every export left in the plan until that date.",
+      "items": [
+        {
+          "title": "Monthly plans",
+          "body": "Cancelling stops the next monthly charge. The first-month introductory price is not charged again."
+        },
+        {
+          "title": "Yearly plans",
+          "body": "You keep the plan to the end of the year paid for."
+        }
+      ]
+    },
+    {
+      "id": "refunds",
+      "title": "When money is returned",
+      "body": "Each case below is judged on the payment record. What each plan costs is listed on the [pricing page](/pricing/).",
+      "table": {
+        "caption": "Refund rules by situation",
+        "columns": [
+          "Situation",
+          "Outcome"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Annual plan cancelled within 14 days of purchase and no exports used",
+              "Full refund"
+            ],
+            "status": "working",
+            "recordKey": "refund-annual-14",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "Charge that was made twice for the same plan",
+              "The duplicate payment is refunded in full"
+            ],
+            "status": "working",
+            "recordKey": "refund-duplicate",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "Export that failed and produced no video file",
+              "Export returned to your allowance, or a refund on request"
+            ],
+            "status": "working",
+            "recordKey": "refund-failed-export",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "Monthly plan cancelled after 14 days, or with exports used",
+              "No refund; plan stays active to the end of the month"
+            ],
+            "status": "working",
+            "recordKey": "refund-monthly-used",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "One Song Pass with its song already exported",
+              "Not refundable"
+            ],
+            "status": "working",
+            "recordKey": "refund-pass-used",
+            "observedAt": "2026-12-10"
+          }
+        ],
+        "lastCheckedAt": "2026-12-10"
+      }
+    },
+    {
+      "id": "how-to-ask",
+      "title": "How to ask for a refund",
+      "body": "Send one message through the [contact form](/contact/) with the email address you paid with, the date of the charge and the plan name. Refunds go back to the same card or account through Stripe and usually show up within five to ten business days."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

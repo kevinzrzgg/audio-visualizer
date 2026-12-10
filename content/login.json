@@ -1,0 +1,53 @@
+{
+  "title": "Sign In | Audio Visualizer",
+  "description": "Sign in to Audio Visualizer to pick up a paid plan and its export history on any device. The free visualizer works without an account.",
+  "h1": "Sign in to Audio Visualizer",
+  "heroText": "Signing in brings back the plan you bought and the exports attached to it, on any device. If you only want to watch a song move, you do not need this page: the [free visualizer](/) runs without an account.",
+  "ctas": [
+    {
+      "label": "Use the free visualizer",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-signing-in-gives",
+      "title": "What signing in gives you",
+      "body": "An account exists for one reason: to hold what you paid for. Nothing else is required of it.",
+      "items": [
+        {
+          "title": "Your plan, on any device",
+          "body": "Monthly, yearly or a One Song Pass: the exports left this month follow you from a laptop to a second computer."
+        },
+        {
+          "title": "Your export history",
+          "body": "The videos you have already rendered can be downloaded again from your [account page](/account/) instead of being made twice."
+        },
+        {
+          "title": "Billing control",
+          "body": "Cancel or change a plan yourself. The terms are on the [pricing page](/pricing/)."
+        }
+      ]
+    },
+    {
+      "id": "if-sign-in-fails",
+      "title": "If signing in fails",
+      "body": "Use the address you paid with. A different address opens an empty account with no plan attached.",
+      "items": [
+        {
+          "title": "No email arrives",
+          "body": "Check the spam folder, then add the sender to your contacts and try once more."
+        },
+        {
+          "title": "Paid but the account is empty",
+          "body": "Write through the [contact form](/contact/) with the email you paid with and the date of the charge, and the plan will be attached."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}
