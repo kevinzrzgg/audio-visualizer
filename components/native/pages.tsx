@@ -16,7 +16,7 @@ const paidTiers = [
 ];
 
 export function HomePage({ content }: PageProps) {
-  const tool = content.sections.find((s) => s.id === "tool");
+  const tool = content.sections.find((s) => s.id === "tool") ?? { id: "tool" };
   const sections = content.sections.filter((s) => s.id !== "tool");
   const closing = sections.find((s) => s.id === "make-yours");
   const body = sections.filter((s) => s.id !== "make-yours");
@@ -28,7 +28,7 @@ export function HomePage({ content }: PageProps) {
           {content.heroText ? <div className="av-lede"><Markdown text={content.heroText} /></div> : null}
         </div>
       </div>
-      <section id={tool?.id ?? "tool"} className="av-container av-tool" aria-label="Music visualizer">
+      <section id={tool.id} className="av-container av-tool" aria-label="Music visualizer">
         <Visualizer />
       </section>
       {body.map((section) => <Section key={section.id} section={section} />)}
