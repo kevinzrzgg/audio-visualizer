@@ -1,0 +1,137 @@
+{
+  "title": "Music Visualizer — Free Online Tool, MP4 With Sound",
+  "description": "A free online music visualizer that runs in your browser: beat-reactive visuals in 9:16 or 16:9, exported as an MP4 with sound. No upload, no watermark, no sign-up.",
+  "h1": "Free online music visualizer",
+  "heroText": "This page loads the tool ready for a classic music visualizer video: a reactive sound wave and spectrum bars that follow every beat. Drop in a track, watch the preview live, and export an MP4 with sound in a 9:16 vertical or 16:9 wide frame. It is the same free tool as on the [homepage](/), running entirely in your browser.",
+  "ctas": [
+    {
+      "label": "Visualize my track now",
+      "href": "/music-visualizer/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How to make the video",
+      "body": "Three steps, and each one happens on your device.",
+      "steps": [
+        {
+          "title": "Add the track",
+          "body": "Drop an MP3, WAV or M4A onto the canvas. The browser decodes it locally, so there is no upload and no wait. Nothing about your file is stored."
+        },
+        {
+          "title": "Set the frame",
+          "body": "Pick 9:16 for Reels, Shorts and TikTok, or 16:9 for YouTube. Style and color changes redraw the preview as you make them."
+        },
+        {
+          "title": "Render and download",
+          "body": "The export encodes the canvas with the song's audio into one MP4. Chrome and Edge render in real time; Safari takes a frame-by-frame path that is slower but produces the same file."
+        },
+        {
+          "title": "Share it",
+          "body": "The finished video saves straight to your device, ready to post."
+        }
+      ]
+    },
+    {
+      "id": "styles",
+      "title": "What you can draw",
+      "body": "A visualizer is judged by how the picture breathes with the track, so the audio's loudness and frequency content are read continuously while the song plays.",
+      "items": [
+        {
+          "title": "Spectrum bars",
+          "body": "Frequency bars across the frame, strongest on the kick and the bass."
+        },
+        {
+          "title": "Waveform line",
+          "body": "A single sound wave drawn across the screen, rising and falling with the music."
+        },
+        {
+          "title": "Beat reactive",
+          "body": "Every style pulses on detected beats, so the picture moves where the music moves."
+        }
+      ]
+    },
+    {
+      "id": "who-uses",
+      "title": "Made for release day",
+      "body": "The people this page is built for all have one thing in common: they released something and it needs a video.",
+      "items": [
+        {
+          "title": "Independent musicians",
+          "body": "A single or an album drop gets a vertical clip the same day, without hiring an editor."
+        },
+        {
+          "title": "Podcasters",
+          "body": "A short vertical clip with a live sound wave gives an episode something to watch in the feed."
+        },
+        {
+          "title": "Channel owners",
+          "body": "Lo-fi and focus-music channels use the paid plans' longer videos to keep a steady supply of posts."
+        }
+      ]
+    },
+    {
+      "id": "cost",
+      "title": "Why it costs nothing here",
+      "body": "Cloud visualizers upload your file and render it on rented servers, which is why they charge per song: EzVisualizer asks $4.99 for a single track or sells monthly plans [as of 10 Dec 2026](https://ezvisualizer.com/pricing). Here the drawing and the encoding run on your own device, so the free plan can stay free. Paid plans exist for longer videos, 4K and higher export counts, on the [pricing page](/pricing/)."
+    },
+    {
+      "id": "closing",
+      "title": "Try it on your own track",
+      "body": "The tool is at the top of this page. Drop in a song and watch it move."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is a music visualizer?",
+      "answer": "Software that turns a song's audio into moving pictures, usually bars or a waveform that react to volume and beat. Creators use it to give a track something to watch on YouTube, TikTok or Instagram."
+    },
+    {
+      "question": "Does it work on my phone?",
+      "answer": "Yes, with a caveat. Desktop Chrome and Edge render in real time. On iPhone, Safari renders frame by frame, which takes longer and gives the same MP4 at the end."
+    },
+    {
+      "question": "Is the free export long enough for a full song?",
+      "answer": "The free plan allows videos up to 3 minutes. Beyond that you need a paid plan: up to 10 minutes on Creator, 20 minutes on Studio and the Release Pass."
+    },
+    {
+      "question": "Can I use the videos commercially?",
+      "answer": "Yes. The video is rendered from your own audio on your own device and carries no watermark. Whether you may publish the underlying music is a rights question this page cannot answer for you."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Audio Visualizer",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Music Visualizer",
+            "item": "https://site.example/music-visualizer/"
+          }
+        ]
+      }
+    ]
+  }
+}

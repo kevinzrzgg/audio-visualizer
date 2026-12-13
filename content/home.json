@@ -1,120 +1,98 @@
 {
-  "title": "Audio Visualizer – Free Music Visualizer Online",
-  "description": "Free audio visualizer online. Drop in a song, press play and watch a beat-reactive waveform follow it live in your browser. No sign-in, no upload, no watermark.",
-  "h1": "Audio Visualizer: watch your song move",
-  "heroText": "Drop in a song and press play. This free audio visualizer draws a beat-reactive picture that follows every kick and snare, live in your browser. Your file stays on your device, you need no account, and nothing is laid over the picture: no watermark.",
+  "title": "Audio Visualizer — Turn Music Into Video, Free & No Upload",
+  "description": "Drop in a song and get a beat-reactive MP4 with sound, free and without upload. No watermark on the picture, no sign-up: everything runs in your browser.",
+  "h1": "Turn your music into a video",
+  "heroText": "Drop a song in and Audio Visualizer draws a beat-reactive sound wave on screen while the track plays. Change the style, the colors or the aspect ratio and the preview follows at once, then export an MP4 with sound. It is free, it runs entirely in your browser, and nothing is uploaded. The picture carries no watermark.",
   "ctas": [
     {
-      "label": "Visualize a song now",
+      "label": "Open the visualizer",
       "href": "/",
       "primary": true
-    },
-    {
-      "label": "See what the plans add",
-      "href": "/pricing/",
-      "primary": false
     }
   ],
   "sections": [
     {
       "id": "how-it-works",
-      "title": "How the picture follows your song",
-      "body": "The song plays, the browser listens to it, and a style turns what it hears into a moving shape. Nothing waits on a server.",
+      "title": "How it works",
+      "body": "The whole job runs on your own device. The song is read with the Web Audio API, the browser's built-in audio engine ([an open web standard documented for developers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)), the picture is drawn frame by frame as it plays, and no server is involved.",
       "steps": [
         {
-          "title": "Open a file from your device",
-          "body": "Drop in an audio file. It loads in the tab you already have open and plays from there."
+          "title": "Drop in your song",
+          "body": "Add an MP3, WAV or M4A file. Playback starts immediately, with no account and no upload step."
         },
         {
-          "title": "Press play",
-          "body": "The browser's built-in sound tools, the Web Audio API, read the playing audio many times a second and split it into low, mid and high frequencies and a loudness curve. This is the method described in the [Web Audio API visualization guide](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Visualizations_with_Web_Audio_API)."
+          "title": "Watch it react",
+          "body": "Beat-reactive bars and a moving waveform follow the music. Style, color and aspect-ratio changes show up in the preview as you make them."
         },
         {
-          "title": "Watch it draw",
-          "body": "With every frame the style turns those readings into a sound wave line, jumping spectrum bars or a pulsing shape. The canvas redraws as long as the song plays, using the audio handling every current browser ships, as documented in the [Web Audio API reference](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)."
+          "title": "Export the MP4",
+          "body": "One action records the canvas together with the song's audio into a downloadable MP4 with sound. Chrome and Edge finish in about the song's length; Safari uses a slower frame-by-frame fallback."
         },
         {
-          "title": "Change the look while it plays",
-          "body": "Switch the style, the colours or the shape of the frame at any moment. The preview updates at once and the song keeps playing, so you hear the drop in the exact look you are testing."
+          "title": "Post it",
+          "body": "The finished file saves straight to your device, ready for YouTube, TikTok or Instagram."
         }
       ]
     },
     {
       "id": "limitations",
-      "title": "What this page does not do",
-      "body": "This page plays your song and draws the picture live. Turning that picture into a video file is covered by the [plans](/pricing/).",
+      "title": "Honest limits",
+      "body": "A browser tool has edges worth knowing before you start.",
       "items": [
         {
-          "title": "No editing timeline",
-          "body": "It does not cut, trim or arrange clips. Come with a finished song and leave with a picture for it."
+          "title": "Free plan caps",
+          "body": "3 exports a month, each up to 3 minutes at 1080p, and the video ends with a 3-second outro card. Paid plans remove the card and raise the caps."
         },
         {
-          "title": "Files, not links",
-          "body": "It reads an audio file from your device. It does not sign in to a streaming service or open a song from a share link."
+          "title": "Browser differences",
+          "body": "Chrome and Edge export in real time. Safari and most phone browsers render frame by frame, which takes several times the song's length."
         },
         {
-          "title": "Loud and quiet, not meaning",
-          "body": "The picture follows volume and frequency. It does not recognise a chorus, a song title or an artist."
+          "title": "Not an editor",
+          "body": "There is no timeline, no trimming and no audio editing. The tool visualizes the file you give it, as it is."
         },
         {
-          "title": "Your song is yours",
-          "body": "Nothing is uploaded, so no copy of your track sits on a server. What the site does keep is listed in the [privacy policy](/privacy/)."
-        },
-        {
-          "title": "If a result looks wrong",
-          "body": "Tell us the song, the style and what you expected to see through the [contact form](/contact/)."
+          "title": "No live mode",
+          "body": "It draws from a file, not from a microphone or a stream, so it is not built for DJ sets or livestream backgrounds."
         }
       ]
     },
     {
-      "id": "make-yours",
-      "title": "Ready to see your song move?",
-      "body": "Drop in a track and the picture starts with the first note."
+      "id": "closing",
+      "title": "Make your first video",
+      "body": "The tool sits at the top of this page. Drop in a track and watch it move."
     }
   ],
   "faq": [
     {
-      "question": "What is an audio visualizer?",
-      "answer": "A program that turns sound into a moving picture. It reads the loudness and the low, mid and high frequencies of a song many times a second, then draws them as lines, bars or shapes that change in time with the music."
+      "question": "Is it really free with no watermark?",
+      "answer": "Yes. The picture itself carries no watermark, and the free plan's caps are listed above. For comparison, EchoWave's free tier exports at 720p with a watermark and an outro card [as of 10 Dec 2026](https://echowave.io/pricing/)."
     },
     {
-      "question": "Is it free, and is there a watermark?",
-      "answer": "Yes, it is free and no watermark is drawn. The picture is shown whole, with no logo or text over it. The preview needs no sign-in."
+      "question": "Where does my song go when I drop it in?",
+      "answer": "Nowhere. Reading, drawing and encoding all happen in your browser. The details are in the [privacy policy](/privacy/)."
     },
     {
-      "question": "What is the difference between a waveform and spectrum bars?",
-      "answer": "A waveform is one long line showing how loud the song is from start to finish. Spectrum bars show the mix of bass, mids and highs at the instant you are hearing, as bars that rise and fall with each beat."
+      "question": "What does export speed depend on?",
+      "answer": "Your browser. Chrome and Edge record in real time, so a 3-minute song takes about 3 minutes. Safari renders frame by frame and takes longer."
     },
     {
-      "question": "Which frame shape fits each platform?",
-      "answer": "Use 9:16 for TikTok, Reels and Shorts, 16:9 for YouTube, and 1:1 for a square post in a feed. The aspect ratio you choose sets the shape of the picture on this page."
+      "question": "Which format should I export for?",
+      "answer": "Choose a 9:16 aspect ratio for Reels, Shorts and TikTok, and 16:9 for YouTube. The video comes out as an MP4 with the song's audio baked in."
     },
     {
-      "question": "Do I need to install anything?",
-      "answer": "No. It runs in the browser tab you already have open, with no app to install and no plugin to enable."
-    },
-    {
-      "question": "Does it work with a podcast or a voice recording?",
-      "answer": "Yes. Anything you can play as an audio file works, including a podcast episode, a voice memo or a DJ set. Speech usually gives a steadier picture than a full mix."
+      "question": "What do the paid plans change?",
+      "answer": "Longer videos, 4K, more exports per month and no outro card. Each plan's numbers are on the [pricing page](/pricing/)."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebSite",
-        "@id": "https://site.example/#website",
-        "name": "Audio Visualizer",
-        "url": "https://site.example/"
-      },
-      {
         "@type": "SoftwareApplication",
-        "@id": "https://site.example/#app",
         "name": "Audio Visualizer",
-        "url": "https://site.example/",
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Web browser",
-        "description": "Free audio visualizer that draws a beat-reactive picture for a song, live in the browser.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -122,55 +100,51 @@
         }
       },
       {
+        "@type": "WebSite",
+        "name": "Audio Visualizer",
+        "url": "https://site.example/"
+      },
+      {
         "@type": "FAQPage",
-        "@id": "https://site.example/#faq",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is an audio visualizer?",
+            "name": "Is it really free with no watermark?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A program that turns sound into a moving picture. It reads the loudness and the low, mid and high frequencies of a song many times a second, then draws them as lines, bars or shapes that change in time with the music."
+              "text": "Yes. The picture itself carries no watermark, and the free plan's caps are listed above. For comparison, EchoWave's free tier exports at 720p with a watermark and an outro card as of 10 Dec 2026."
             }
           },
           {
             "@type": "Question",
-            "name": "Is it free, and is there a watermark?",
+            "name": "Where does my song go when I drop it in?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, it is free and no watermark is drawn. The picture is shown whole, with no logo or text over it. The preview needs no sign-in."
+              "text": "Nowhere. Reading, drawing and encoding all happen in your browser."
             }
           },
           {
             "@type": "Question",
-            "name": "What is the difference between a waveform and spectrum bars?",
+            "name": "What does export speed depend on?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A waveform is one long line showing how loud the song is from start to finish. Spectrum bars show the mix of bass, mids and highs at the instant you are hearing, as bars that rise and fall with each beat."
+              "text": "Your browser. Chrome and Edge record in real time, so a 3-minute song takes about 3 minutes. Safari renders frame by frame and takes longer."
             }
           },
           {
             "@type": "Question",
-            "name": "Which frame shape fits each platform?",
+            "name": "Which format should I export for?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Use 9:16 for TikTok, Reels and Shorts, 16:9 for YouTube, and 1:1 for a square post in a feed. The aspect ratio you choose sets the shape of the picture on this page."
+              "text": "Choose a 9:16 aspect ratio for Reels, Shorts and TikTok, and 16:9 for YouTube. The video comes out as an MP4 with the song's audio baked in."
             }
           },
           {
             "@type": "Question",
-            "name": "Do I need to install anything?",
+            "name": "What do the paid plans change?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. It runs in the browser tab you already have open, with no app to install and no plugin to enable."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does it work with a podcast or a voice recording?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Anything you can play as an audio file works, including a podcast episode, a voice memo or a DJ set. Speech usually gives a steadier picture than a full mix."
+              "text": "Longer videos, 4K, more exports per month and no outro card. Each plan's numbers are on the pricing page."
             }
           }
         ]

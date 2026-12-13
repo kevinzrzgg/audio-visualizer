@@ -1,11 +1,11 @@
 {
   "name": "Audio Visualizer",
   "short_name": "Audio Visualizer",
-  "description": "Turn a song into a video in your browser. Drop an audio file, pick a style, export an MP4 with sound. No upload, no sign-up, works on mobile.",
+  "description": "Turn your song into a beat-reactive video right in your browser. No upload, no sign-up, MP4 export with sound. Free, works on mobile and Safari.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#ff6fae",
-  "theme_color": "#ff6fae",
+  "background_color": "#0e1420",
+  "theme_color": "#0e1420",
   "icons": [
     {
       "src": "/favicon.svg",

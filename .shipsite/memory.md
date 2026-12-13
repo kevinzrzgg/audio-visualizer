@@ -25,5 +25,6 @@ _(none yet)_
 - 2026-12-10 · The working copy arrived with an empty components/native/registry.tsx: no page was ever written, so `npm run build` fails with native_route_missing:/pricing until "/" and "/pricing/" are registered there. — why: The earlier engineer's run was refused (repository_not_bound) before any page was authored; the tree holds only the starter. (from run_96dc2473-0cb)
 
 ## Lessons
+- 2026-12-13 · check_design 的 prose 参数必须传完整正文文本,不能传 read_output 的摘录 id——传 id 会把存储的中文正文整个覆盖成那行字,导致 components/中文检查全部回退,必须整篇重写。 — why: run_4922d7f9 后续设计轮:prose:"[read earlier...]" 被当作字面文本存入,check 立即报 0 汉字;重发全文才恢复。 (from run_61d5b9f1-3e9-design)
 - 2026-12-10 · This site launches free first on purpose: no sign-in, no checkout, no /login or /account. The build check's "launches free first" line is expected every round and must not trigger a re-plan or switching payments on. — why: PRD, pricing contract and done criteria all state the free-first launch; the engineer's build never started only because the working copy was refused (repository_not_bound) before the repository was bound. (from run_6f404e3f-de7)
 - 2026-12-10 · 首页放映窗高度必须封顶（桌面约 420px、手机约 190px），标题最多两行、手机隐藏照片，否则播放键掉出首屏。 — why: 首页首屏渲染实测：按 16:9 自然比例撑开的画布把播放键挤到 1440×900 首屏之下，标题折成三行。 (from run_4922d7f9-0fe-design)
