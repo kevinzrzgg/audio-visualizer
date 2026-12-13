@@ -8,12 +8,14 @@ import type { SiteConfig } from "../../lib/site-config";
 export const INK = "#160b1c";
 
 const css = `
-:root{--bg:#ff6fae;--surface:#ffe4ee;--text:#2b1436;--accent:#7a1255;--ink:#160b1c;--measure:82ch;--max:1320px}
+:root{--bg:#ff6fae;--surface:#ffe4ee;--text:#2b1436;--accent:#7a1255;--ink:#160b1c;--measure:70ch;--max:1320px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font-family:Karla,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:Syne,system-ui,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.15;margin:0 0 .5em}
-h1{font-size:clamp(2.1rem,4.2vw,3.4rem)}h2{font-size:clamp(1.5rem,2.4vw,2rem)}h3{font-size:1.1rem}
+/* text-display / text-title: the kit's Utopia steps 4 and 3, copied as literals
+   because the kit stylesheet is not linked on these pages. */
+h1{font-size:clamp(2.0736rem,1.8236rem + 1.0255vw,2.7466rem)}h2{font-size:clamp(1.728rem,1.5537rem + .7151vw,2.1973rem)}h3{font-size:1.1rem}
 p{margin:0 0 1em}a{color:var(--accent)}
 .av-skip{position:absolute;left:1rem;top:-4rem;background:var(--ink);color:#fff;padding:.6rem 1rem;border-radius:10px;z-index:50}
 .av-skip:focus{top:1rem}
@@ -68,6 +70,7 @@ p{margin:0 0 1em}a{color:var(--accent)}
 .av-table th,.av-table td{text-align:left;padding:.75rem .9rem;border-bottom:1px solid rgba(43,20,54,.1);vertical-align:top}
 .av-table tr:last-child td{border-bottom:0}
 .av-table th{font-family:Syne,system-ui,sans-serif}
+.av-table thead th{white-space:nowrap;min-width:112px}
 .av-table td:first-child{font-weight:700}
 .av-footer{margin-top:3rem;padding:2.5rem 0 2rem;color:var(--text)}
 .av-footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.5rem}

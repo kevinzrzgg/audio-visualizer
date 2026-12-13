@@ -65,7 +65,8 @@
               "Exports a month",
               "10",
               "30",
-              "30"
+              "30",
+              "1"
             ],
             "status": "working",
             "recordKey": "exports",
@@ -76,7 +77,8 @@
               "Longest video",
               "10 minutes",
               "20 minutes (10 on phones)",
-              "20 minutes (10 on phones)"
+              "20 minutes (10 on phones)",
+              "20 minutes"
             ],
             "status": "working",
             "recordKey": "minutes",
@@ -86,6 +88,7 @@
             "cells": [
               "End card",
               "3 seconds",
+              "None",
               "None",
               "None"
             ],
@@ -98,7 +101,8 @@
               "Picture quality",
               "1080p at 30 fps",
               "4K at 60 fps on desktop Chrome and Edge",
-              "4K at 60 fps on desktop Chrome and Edge"
+              "4K at 60 fps on desktop Chrome and Edge",
+              "Up to 4K on exports up to 5 minutes"
             ],
             "status": "working",
             "recordKey": "quality",
@@ -109,7 +113,8 @@
               "Frame shapes",
               "16:9, 9:16, 1:1",
               "16:9, 9:16, 1:1, 4:5",
-              "16:9, 9:16, 1:1, 4:5"
+              "16:9, 9:16, 1:1, 4:5",
+              "Every format, including 4:5"
             ],
             "status": "working",
             "recordKey": "shapes",
@@ -120,7 +125,8 @@
               "Saved templates",
               "Not included",
               "Yes",
-              "Yes, including client work"
+              "Yes, including client work",
+              "Yes"
             ],
             "status": "working",
             "recordKey": "templates",
@@ -131,7 +137,8 @@
               "Songs queued for export",
               "1 at a time",
               "1 at a time",
-              "Up to 10"
+              "Up to 10",
+              "1 song"
             ],
             "status": "working",
             "recordKey": "batch",
@@ -142,7 +149,8 @@
               "Your logo, fonts and colours",
               "Not included",
               "Not included",
-              "Yes"
+              "Yes",
+              "Not included"
             ],
             "status": "working",
             "recordKey": "brand",
@@ -153,7 +161,8 @@
               "Free re-export of a song",
               "Not included",
               "30 days",
-              "Not included"
+              "Not included",
+              "30 days"
             ],
             "status": "working",
             "recordKey": "reexport",

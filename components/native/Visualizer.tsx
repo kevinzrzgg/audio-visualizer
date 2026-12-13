@@ -419,7 +419,7 @@ const vizCss = `
 .viz-meta{display:flex;justify-content:space-between;gap:1rem;margin-top:.7rem;font-variant-numeric:tabular-nums;font-weight:700}
 .viz-time{color:#7a1255;white-space:nowrap}
 .viz-controls{display:flex;flex-direction:column;gap:.9rem;justify-content:center}
-.viz-row{display:flex;gap:.6rem;align-items:stretch}
+.viz-row{display:flex;gap:.6rem;align-items:flex-end}
 .viz-selects{flex-direction:column;align-items:stretch}
 .viz-selects label{display:grid;gap:.25rem;font-weight:700;font-size:.95rem}
 .viz select,.viz-file{font:inherit;min-height:44px;border-radius:10px;border:1px solid rgba(43,20,54,.25);background:#fff8fa;color:#2b1436;padding:0 .8rem}
