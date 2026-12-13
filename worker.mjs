@@ -111,6 +111,7 @@ export function cacheControlFor(pathname, status) {
 }
 
 import { handleContact } from "./backend/contact.mjs";
+import { handleEvents } from "./backend/events.mjs";
 
 function withSecurityHeaders(response, request, env) {
   const preview = env.SHIPSITE_ENVIRONMENT === "preview";
@@ -126,9 +127,16 @@ export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
-    if (new URL(request.url).pathname === "/api/contact") {
+    const apiPathname = new URL(request.url).pathname;
+    if (apiPathname === "/api/contact") {
       const contact = await handleContact(request, env);
       return withSecurityHeaders(contact, request, env);
+    }
+    // The site's measurement route (POST /api/_site/events): handled before the
+    // static assets, which would answer the POST with 405 (the launch check).
+    if (apiPathname === "/api/_site/events") {
+      const events = await handleEvents(request, env);
+      return withSecurityHeaders(events, request, env);
     }
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
