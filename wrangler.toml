@@ -21,6 +21,7 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-4b5ad5bb-24e-audio-visualize.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_4b5ad5bb-24e"
 
 [env.preview]
 name = "audio-visualizer-preview"
@@ -47,6 +48,7 @@ migrations_dir = "migrations"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-4b5ad5bb-24e-audio-visualize.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_4b5ad5bb-24e"
 
 [env.production]
 name = "audio-visualizer"
@@ -73,3 +75,4 @@ migrations_dir = "migrations"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-4b5ad5bb-24e-audio-visualize.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_4b5ad5bb-24e"

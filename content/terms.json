@@ -23,7 +23,7 @@
     {
       "id": "paid-plans",
       "title": "Paid plans",
-      "body": "Paid plans are billed through Stripe under the prices shown on the [pricing page](/pricing/). Subscriptions renew until you cancel; cancellation is covered on our [Refunds & Cancellation](/refund/) page. These terms and our [Privacy Policy](/privacy/) apply to every plan."
+      "body": "Paid plans are billed through Waffo under the prices shown on the [pricing page](/pricing/). Subscriptions renew until you cancel; cancellation is covered on our [Refunds & Cancellation](/refund/) page. These terms and our [Privacy Policy](/privacy/) apply to every plan."
     }
   ],
   "schema": {

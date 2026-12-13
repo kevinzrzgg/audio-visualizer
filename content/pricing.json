@@ -1,6 +1,6 @@
 {
   "title": "Pricing — Audio Visualizer",
-  "description": "Free exports in your browser, with paid plans for longer videos, 4K and no outro card. Monthly, yearly and a one-time pass. Checkout by Stripe, cancel anytime.",
+  "description": "Free exports in your browser, with paid plans for longer videos, 4K and no outro card. Monthly, yearly and a one-time pass. Checkout by Waffo, cancel anytime.",
   "h1": "Audio Visualizer pricing",
   "heroText": "Everyone starts free, in the browser, with no sign-up to try the tool. The paid plans are for creators who export often and want longer videos, 4K and a clean end card.",
   "ctas": [
@@ -16,7 +16,7 @@
       "primary": true,
       "action": "checkout",
       "product": "creator",
-      "provider": "stripe"
+      "provider": "waffo"
     },
     {
       "label": "Get Creator yearly — $70/yr",
@@ -24,7 +24,7 @@
       "primary": false,
       "action": "checkout",
       "product": "creator-annual",
-      "provider": "stripe"
+      "provider": "waffo"
     },
     {
       "label": "Get Studio — $15/mo",
@@ -32,7 +32,7 @@
       "primary": false,
       "action": "checkout",
       "product": "studio",
-      "provider": "stripe"
+      "provider": "waffo"
     },
     {
       "label": "Get Studio yearly — $150/yr",
@@ -40,7 +40,7 @@
       "primary": false,
       "action": "checkout",
       "product": "studio-annual",
-      "provider": "stripe"
+      "provider": "waffo"
     },
     {
       "label": "Buy the Release Pass — $9.99",
@@ -48,14 +48,14 @@
       "primary": false,
       "action": "checkout",
       "product": "release-pass",
-      "provider": "stripe"
+      "provider": "waffo"
     }
   ],
   "sections": [
     {
       "id": "plans",
       "title": "Plans",
-      "body": "Checkout runs on Stripe, and a subscription can be cancelled anytime. Each card below states what it includes and its limits.",
+      "body": "Checkout runs on Waffo, and a subscription can be cancelled anytime. Each card below states what it includes and its limits.",
       "items": [
         {
           "title": "Free",

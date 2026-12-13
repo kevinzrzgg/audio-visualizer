@@ -111,6 +111,31 @@ export function cacheControlFor(pathname, status) {
 }
 
 import { handleContact } from "./backend/contact.mjs";
+import { handleSiteEvent } from "./backend/events.mjs";
+import { authConfig, authStart, authCallback, authMe, authLogout } from "./backend/auth.mjs";
+import { payCheckout, payReturn, payWebhook, payStatus, payPlan, payPortal, usageExport } from "./backend/pay.mjs";
+
+// The site's own JSON APIs, answered before the asset layer sees the
+// request. Contact and the event store keep rows in D1; auth and pay answer
+// their not-configured forms until the owner connects Google sign-in and
+// Waffo (the site launches free first).
+const apiHandlers = {
+  "/api/contact": handleContact,
+  "/api/_site/contact": handleContact,
+  "/api/_site/events": handleSiteEvent,
+  "/api/auth/config": authConfig,
+  "/api/auth/google/start": authStart,
+  "/api/auth/google/callback": authCallback,
+  "/api/auth/me": authMe,
+  "/api/auth/logout": authLogout,
+  "/api/pay/checkout": payCheckout,
+  "/api/pay/return": payReturn,
+  "/api/pay/webhook": payWebhook,
+  "/api/pay/status": payStatus,
+  "/api/pay/plan": payPlan,
+  "/api/pay/portal": payPortal,
+  "/api/usage/export": usageExport,
+};
 
 function withSecurityHeaders(response, request, env) {
   const preview = env.SHIPSITE_ENVIRONMENT === "preview";
@@ -126,9 +151,10 @@ export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
-    if (new URL(request.url).pathname === "/api/contact") {
-      const contact = await handleContact(request, env);
-      return withSecurityHeaders(contact, request, env);
+    const apiHandler = apiHandlers[new URL(request.url).pathname];
+    if (apiHandler) {
+      const apiResponse = await apiHandler(request, env);
+      return withSecurityHeaders(apiResponse, request, env);
     }
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
@@ -143,7 +169,7 @@ export default {
     // names an honest type and the 404 stays diagnosable as a 404.
     if (!headers.has("Content-Type")) headers.set("Content-Type", "text/plain; charset=utf-8");
     const preview = env.SHIPSITE_ENVIRONMENT === "preview";
-    headers.set("Content-Security-Policy", `base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com; frame-ancestors ${preview ? "https://shipsite.ai https://www.shipsite.ai" : "'none'"}; form-action 'self' https://accounts.google.com https://connect.stripe.com`);
+    headers.set("Content-Security-Policy", `base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com; frame-ancestors ${preview ? "https://shipsite.ai https://www.shipsite.ai" : "'none'"}; form-action 'self' https://accounts.google.com`);
     headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
     headers.set("X-Content-Type-Options", "nosniff");
     if (!preview) headers.set("X-Frame-Options", "DENY");

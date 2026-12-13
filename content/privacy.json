@@ -18,7 +18,7 @@
     {
       "id": "data-we-collect",
       "title": "Data we collect",
-      "body": "If you buy a plan, our payment provider Stripe processes your payment details. We never see your card number. If you write to us through the [contact page](/contact/), we keep your message and the email address you give us, and use them only to reply."
+      "body": "If you buy a plan, our payment provider Waffo processes your payment details. We never see your card number. If you write to us through the [contact page](/contact/), we keep your message and the email address you give us, and use them only to reply."
     },
     {
       "id": "accounts",

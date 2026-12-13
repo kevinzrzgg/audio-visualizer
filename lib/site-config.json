@@ -48,7 +48,7 @@
     "path": "/pricing/",
     "contentKey": "pricing",
     "title": "Pricing — Audio Visualizer",
-    "description": "Free exports in your browser, with paid plans for longer videos, 4K and no outro card. Monthly, yearly and a one-time pass. Checkout by Stripe, cancel anytime.",
+    "description": "Free exports in your browser, with paid plans for longer videos, 4K and no outro card. Monthly, yearly and a one-time pass. Checkout by Waffo, cancel anytime.",
     "index": true,
     "canonical": "/pricing/",
     "navLabel": "Pricing",
@@ -501,7 +501,7 @@
         },
         {
           "type": "actions",
-          "variant": "trust line: checkout runs on Stripe, cancel anytime, refunds"
+          "variant": "trust line: checkout runs on Waffo, cancel anytime, refunds"
         },
         {
           "type": "footer"

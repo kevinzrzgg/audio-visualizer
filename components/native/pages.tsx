@@ -1,117 +1,287 @@
-import type { PageProps } from "./site";
-import { Page, Hero, Section, Faq, Closing, Markdown } from "./site";
-import Visualizer from "./Visualizer";
+import type { PageSection } from "../../lib/content";
+import { uiStringsFor } from "../../lib/ui-strings";
+import { Stage } from "./Stage";
 import { ContactForm } from "./ContactForm";
-import type { ReactNode } from "react";
+import {
+  Page,
+  Section,
+  Steps,
+  Cards,
+  Points,
+  DataTable,
+  Faq,
+  Closing,
+  Markdown,
+  type PageProps,
+} from "./site";
 
-const freeTier = { name: "Free", price: "$0", period: "forever", blurb: "Everything you need to make a music video tonight.", features: ["Plays as much as you like in the browser", "All 12 styles and 6 color sets", "16:9, 9:16 and 1:1 frames", "No sign-in and no upload"], recommended: false, href: "/" };
+type SplitSection = PageSection & { steps?: { title: string; body: string }[] };
 
-/* Paid plans stay on the page as "Coming soon": this launch is free first. */
-const paidTiers = [
-  { name: "Pro", price: "$7.99", period: "per month", features: ["Everything in Free", "$1 for your first month, new customers only", "10 video exports a month with sound", "No watermark", "Up to 10-minute songs"] },
-  { name: "Pro, billed yearly", price: "$6.67", period: "per month, billed $79.99 yearly", features: ["Everything in Pro", "Save 17%"] },
-  { name: "Studio", price: "$15.99", period: "per month", features: ["Everything in Pro", "30 video exports a month", "Custom logo and colors", "Videos up to 20 minutes (10 on phones)"] },
-  { name: "Studio, billed yearly", price: "$13.33", period: "per month, billed $159.99 yearly", features: ["Everything in Studio", "Save 17%"] },
-  { name: "One Song Pass", price: "$4.99", period: "one payment", features: ["1 video export with sound", "No watermark", "Videos up to 20 minutes (10 on phones)", "Does not renew"] },
-];
-
-export function HomePage({ content }: PageProps) {
-  const tool = content.sections.find((s) => s.id === "tool") ?? { id: "tool" };
-  const sections = content.sections.filter((s) => s.id !== "tool");
-  const closing = sections.find((s) => s.id === "make-yours");
-  const body = sections.filter((s) => s.id !== "make-yours");
+function SplitSectionLayout({ section, withSide }: { section: SplitSection; withSide: boolean }) {
   return (
-    <Page current="/">
-      <div className="av-container av-hero">
-        <div>
-          <h1>{content.h1}</h1>
-          {content.heroText ? <div className="av-lede"><Markdown text={content.heroText} /></div> : null}
+    <section className="av-section" id={section.id}>
+      <div className="av-shell av-split">
+        <div className="av-split-main">
+          <h2>{section.title}</h2>
+          <p className="av-prose"><Markdown text={section.body} /></p>
+          {section.steps ? <Steps steps={section.steps} /> : null}
         </div>
+        {withSide && section.image ? (
+          <figure className="av-figure av-split-side">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={section.image.src} alt={section.image.alt} loading="lazy" />
+            <figcaption className="credit">{section.image.credit ?? section.image.caption}</figcaption>
+          </figure>
+        ) : null}
       </div>
-      <section id={tool.id} className="av-container av-tool" aria-label="Music visualizer">
-        <Visualizer />
+    </section>
+  );
+}
+
+function GenericSection({ section, tone, cardCols }: { section: PageSection; tone?: "band" | "base"; cardCols?: 2 | 3 | 4 }) {
+  return (
+    <Section id={section.id} title={section.title} body={section.body} tone={tone}>
+      {section.items ? <Cards items={section.items} cols={cardCols ?? 3} /> : null}
+      {section.table ? <DataTable table={section.table} /> : null}
+    </Section>
+  );
+}
+
+function LedeBand({ text }: { text: string }) {
+  return (
+    <section className="av-band av-ledeband">
+      <div className="av-shell"><p className="av-lede"><Markdown text={text} /></p></div>
+    </section>
+  );
+}
+
+export function HomePage(props: PageProps) {
+  const { content, config } = props;
+  const closing = content.sections.find((s) => s.id === "closing");
+  const start = content.ctas[0];
+  const before = content.sections.filter((s) => s.id !== "closing" && s.id !== "intro");
+  return (
+    <Page route={props.route} config={config}>
+      <section className="av-toolzone" id="tool">
+        <div className="av-shell">
+          <h1 className="av-h1">{content.h1}</h1>
+          <Stage aspect="16:9" language="en" />
+        </div>
       </section>
-      {body.map((section) => <Section key={section.id} section={section} />)}
-      <Faq entries={(content.faq ?? []).map((f) => ({ question: f.question, answer: f.answer }))} title="Frequently asked questions" />
-      {closing ? (
-        <Closing id={closing.id} title={closing.title} line={closing.body} action={<a className="av-btn" href="#tool">Open the visualizer</a>} />
+      <LedeBand text={content.heroText} />
+      {before.map((s, i) => {
+        if (s.id === "how-it-works") return <SplitSectionLayout key={s.id} section={s} withSide={Boolean(s.image)} />;
+        return (
+          <GenericSection
+            key={s.id}
+            section={s}
+            tone={i % 2 === 1 ? "band" : "base"}
+            cardCols={s.id === "limitations" ? 2 : 3}
+          />
+        );
+      })}
+      {content.faq?.length ? (
+        <Section id="faq">
+          <Faq items={content.faq} />
+        </Section>
+      ) : null}
+      {closing && start ? (
+        <Closing
+          id="closing"
+          title={closing.title}
+          body={closing.body}
+          actionLabel={start.label}
+          href="#tool"
+        />
       ) : null}
     </Page>
   );
 }
 
-export function PricingPage({ content }: PageProps) {
-  const comparison = content.sections.find((s) => s.table);
-  const others = content.sections.filter((s) => s.id !== "plans" && s.id !== "comparison" && s.id !== "faq" && s.table === undefined);
+export function MusicVisualizerPage(props: PageProps) {
+  const { content, config } = props;
+  const closing = content.sections.find((s) => s.id === "actions");
+  const start = content.ctas[0];
   return (
-    <Page current="/pricing/">
-      <Hero content={content} />
-      <section id="plans" className="av-container av-band" aria-labelledby="plans-h">
-        <div className="av-sec-head"><h2 id="plans-h">{content.sections.find((s) => s.id === "plans")?.title ?? "Plans"}</h2></div>
-        <div className="av-tiers">
-          <TierCard tier={freeTier} />
-          {paidTiers.map((t) => <TierCard key={t.name} tier={t} soon />)}
+    <Page route={props.route} config={config}>
+      <section className="av-toolzone" id="tool">
+        <div className="av-shell">
+          <h1 className="av-h1">{content.h1}</h1>
+          <Stage aspect="9:16" language="en" />
         </div>
       </section>
-      {comparison ? <Section section={comparison} /> : null}
-      {others.map((section) => <Section key={section.id} section={section} />)}
-      <Faq entries={(content.faq ?? []).map((f) => ({ question: f.question, answer: f.answer }))} title="Pricing questions" />
+      <LedeBand text={content.heroText} />
+      {content.sections.map((s, i) => {
+        if (s.id === "how-it-works") return <SplitSectionLayout key={s.id} section={s} withSide={Boolean(s.image)} />;
+        if (s.id === "actions" && closing && start) {
+          return (
+            <Closing
+              id={closing.id}
+              key={s.id}
+              title={closing.title}
+              body={closing.body}
+              actionLabel={start.label}
+              href="#tool"
+            />
+          );
+        }
+        return (
+          <GenericSection
+            key={s.id}
+            section={s}
+            tone={i % 2 === 1 ? "band" : "base"}
+            cardCols={s.id === "styles" ? 4 : 3}
+          />
+        );
+      })}
+      {content.faq?.length ? (
+        <Section id="faq">
+          <Faq items={content.faq} />
+        </Section>
+      ) : null}
     </Page>
   );
 }
 
-type Tier = { name: string; price: string; period: string; features: string[]; recommended?: boolean; href?: string };
+// Launch state (shared/free-first-launch): the site shows no sign-in and no
+// checkout controls until the owner connects Google sign-in and Waffo. The
+// plans and their exact contract prices stay listed; nothing is for sale yet.
+const TIER_PRICE: Record<string, { big: string; unit?: string; strike?: string }> = {
+  Free: { big: "$0", unit: "forever" },
+  Creator: { big: "$1", unit: "first month", strike: "$7/mo" },
+  Studio: { big: "$15", unit: "/mo" },
+  "Release Pass": { big: "$9.99", unit: "once" },
+};
 
-function TierCard({ tier, soon }: { tier: Tier; soon?: boolean }) {
+const YEARLY_ALT: Record<string, string> = {
+  Creator: "Same limits, billed once: $5.83/mo, save 17%, billed $70 yearly.",
+  Studio: "Same limits, billed once: $12.50/mo, save 17%, billed $150 yearly.",
+};
+
+const TIER_ORDER = ["Free", "Creator", "Studio", "Release Pass"];
+
+function TierCard({ item, recommended }: { item: { title: string; body: string }; recommended?: boolean }) {
+  const price = TIER_PRICE[item.title];
+  const alt = YEARLY_ALT[item.title];
+  if (!price) return null;
   return (
-    <article className="av-tier" data-tier={tier.name}>
-      {tier.recommended ? <span className="av-tag">Start here</span> : null}
-      <h3>{tier.name}</h3>
-      <p className="av-price">{tier.price}<small> {tier.period}</small></p>
-      <ul>{tier.features.map((f) => <li key={f}>{f}</li>)}</ul>
-      {soon ? (
-        <span className="av-btn av-btn-ghost" aria-disabled="true">Coming soon</span>
-      ) : (
-        <a className="av-btn" href={tier.href ?? "/"}>Start free</a>
-      )}
-    </article>
+    <div className={`av-tier${recommended ? " av-tier-rec" : ""}`}>
+      <h3>{item.title}</h3>
+      <p className="av-price">
+        <span className="av-price-big">{price.big}</span>
+        {price.unit ? <span className="av-price-unit">{price.unit}</span> : null}
+        {price.strike ? <s>{price.strike}</s> : null}
+      </p>
+      {alt ? <p className="av-tier-alt">{alt}</p> : null}
+      <p className="av-tier-body"><Markdown text={item.body} /></p>
+      {item.title !== "Free" ? <p className="av-tier-soon">Coming soon</p> : null}
+    </div>
   );
 }
 
-export function ContactPage({ content }: PageProps) {
-  const sections = content.sections;
+export function PricingPage(props: PageProps) {
+  const { content, config } = props;
+  const plans = content.sections.find((s) => s.id === "plans");
+  const comparison = content.sections.find((s) => s.id === "comparison");
+  const faqSec = content.sections.find((s) => s.id === "faq");
+  const byTitle = new Map((plans?.items ?? []).map((item) => [item.title, item]));
+  const start = content.ctas.find((c) => c.action !== "checkout") ?? content.ctas[0];
   return (
-    <Page current="/contact/">
-      <Hero content={content} />
-      <section id="contact-form" className="av-container av-band" aria-labelledby="contact-form-h">
-        <div className="av-sec-head">
-          <h2 id="contact-form-h">Send us a message</h2>
-          <p>We answer within two working days.</p>
+    <Page route={props.route} config={config}>
+      <section className="av-section" id="plans" style={{ paddingTop: 44 }}>
+        <div className="av-shell">
+          <h1 className="av-h1 av-h1page">{content.h1}</h1>
+          <p className="av-lede"><Markdown text={content.heroText} /></p>
+          {start ? (
+            <p style={{ marginTop: 20 }}>
+              <a className="av-closing-btn" href="/" style={{ minWidth: 220 }}>{start.label}</a>
+            </p>
+          ) : null}
+          <p className="av-launch">
+            <strong>Paid plans go on sale at launch.</strong> Until then the tool is free, with no sign-up.
+          </p>
+          <div className="av-tiers">
+            {TIER_ORDER.map((title) => {
+              const item = byTitle.get(title);
+              return item ? <TierCard key={title} item={item} recommended={title === "Creator"} /> : null;
+            })}
+          </div>
         </div>
-        <ContactForm />
       </section>
-      {sections.map((section) => <Section key={section.id} section={section} />)}
+      {comparison ? (
+        <Section id="comparison" title={comparison.title} body={comparison.body} tone="band">
+          {comparison.table ? <DataTable table={comparison.table} /> : null}
+        </Section>
+      ) : null}
+      {faqSec ? (
+        <Section id="faq" title={faqSec.title} body={faqSec.body}>
+          {content.faq?.length ? <Faq items={content.faq} /> : null}
+        </Section>
+      ) : null}
     </Page>
   );
 }
 
-export function LegalPage({ content, current }: PageProps & { current: string }) {
+export function ContactPage(props: PageProps) {
+  const { content, config } = props;
+  const t = uiStringsFor("en");
+  const write = content.ctas[0];
   return (
-    <Page current={current}>
-      <Hero content={content} />
-      {content.sections.map((section) => <Section key={section.id} section={section} />)}
-      <section className="av-container av-band" aria-label="Contact about this policy">
-        <div className="av-sec-head">
-          <h2>Questions about this page</h2>
-          <div><Markdown text="Write through the [contact form](/contact/)." /></div>
+    <Page route={props.route} config={config}>
+      <section className="av-section" id="contact">
+        <div className="av-shell">
+          <h1 className="av-h1 av-h1page">{content.h1}</h1>
+          <p className="av-lede"><Markdown text={content.heroText} /></p>
+          <div className="av-contact-grid">
+            <div className="av-contact-main">
+              <ContactForm />
+            </div>
+            <aside className="av-contact-side">
+              <div className="av-contact-block">
+                <h2>Reach us directly</h2>
+                <a className="av-mail-big" href={`mailto:${t.supportEmail}`}>{t.supportEmail}</a>
+                {write ? (
+                  <p className="av-prose">
+                    <a className="av-quietlink" href={write.href}>{write.label}</a>
+                  </p>
+                ) : null}
+              </div>
+              {content.sections.map((s) => (
+                <div key={s.id} className="av-contact-block">
+                  <h2>{s.title}</h2>
+                  <p className="av-prose"><Markdown text={s.body} /></p>
+                  {s.items ? <Points items={s.items} /> : null}
+                </div>
+              ))}
+            </aside>
+          </div>
         </div>
       </section>
     </Page>
   );
 }
 
-export function makeLegal(current: string) {
-  return function Legal(props: PageProps) { return <LegalPage {...props} current={current} />; };
+export function makeLegal(_route: string) {
+  function LegalPage(props: PageProps) {
+    const { content, config } = props;
+    return (
+      <Page route={props.route} config={config}>
+        <section className="av-section av-legalhead">
+          <div className="av-shell">
+            <h1 className="av-h1 av-h1page">{content.h1}</h1>
+            <p className="av-lede"><Markdown text={content.heroText} /></p>
+          </div>
+        </section>
+        {content.sections.map((s) => (
+          <GenericSection key={s.id} section={s} tone={s.id === content.sections[0]?.id ? "band" : "base"} />
+        ))}
+        {content.faq?.length ? (
+          <Section id="faq">
+            <Faq items={content.faq} />
+          </Section>
+        ) : null}
+      </Page>
+    );
+  }
+  return LegalPage;
 }
-
-export type { ReactNode };
