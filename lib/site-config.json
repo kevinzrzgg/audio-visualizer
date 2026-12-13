@@ -589,69 +589,6 @@
         ]
       }
     },
-    "/account/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero",
-            "emphasis": "lead"
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "group",
-                "span": 7,
-                "children": [
-                  {
-                    "type": "cards",
-                    "variant": "plan name and exports left as two large figures over short t",
-                    "source": "plan-and-usage"
-                  }
-                ]
-              },
-              {
-                "type": "group",
-                "span": 5,
-                "children": [
-                  {
-                    "type": "media",
-                    "variant": "small framed photograph"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "group",
-                "span": 12,
-                "children": [
-                  {
-                    "type": "table",
-                    "source": "export-history",
-                    "mobilePresentation": "cards"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "prose",
-            "source": "account-settings"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
     "/": {
       "root": {
         "type": "shell",
@@ -1239,25 +1176,6 @@
       "generationPrompt": null,
       "fallbackQuery": null,
       "treatment": "Small framed photograph beside the three account points"
-    },
-    {
-      "path": "/images/account-hard-drive.png",
-      "subject": "A laptop beside a small external drive and a notebook",
-      "purpose": "",
-      "alt": "A laptop beside a small external drive and a notebook",
-      "source": "https://images.pexels.com/photos/5951759/pexels-photo-5951759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-      "sourcePage": "https://www.pexels.com/photo/portable-drive-connected-to-laptop-5951759/",
-      "license": "pexels-license",
-      "attribution": "Arina Krasnikova via Pexels",
-      "kind": "decorative",
-      "role": "section-media",
-      "route": "/account/",
-      "sectionId": "export-history",
-      "recordKey": null,
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null,
-      "treatment": "Small framed photograph above the export history"
     },
     {
       "path": "/images/entities/exports.svg",

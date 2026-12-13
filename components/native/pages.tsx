@@ -4,15 +4,15 @@ import Visualizer from "./Visualizer";
 import { ContactForm } from "./ContactForm";
 import type { ReactNode } from "react";
 
-const freeTier = { name: "Free", price: "$0", period: "forever", blurb: "Everything you need to make a music video tonight.", features: ["Unlimited plays in the browser", "All 12 styles and 6 color sets", "16:9, 9:16 and 1:1 frames", "No sign-in and no upload"], recommended: false, href: "/" };
+const freeTier = { name: "Free", price: "$0", period: "forever", blurb: "Everything you need to make a music video tonight.", features: ["Plays as much as you like in the browser", "All 12 styles and 6 color sets", "16:9, 9:16 and 1:1 frames", "No sign-in and no upload"], recommended: false, href: "/" };
 
 /* Paid plans stay on the page as "Coming soon": this launch is free first. */
 const paidTiers = [
-  { name: "Pro", price: "$12", period: "per month", features: ["Everything in Free", "10 video exports a month with sound", "No watermark", "Up to 10-minute songs"] },
-  { name: "Pro, billed yearly", price: "$8", period: "per month, billed yearly", features: ["Everything in Pro", "Two months free"] },
-  { name: "Studio", price: "$29", period: "per month", features: ["Everything in Pro", "Unlimited exports", "Custom logo and colors", "Up to 30-minute songs"] },
-  { name: "Studio, billed yearly", price: "$19", period: "per month, billed yearly", features: ["Everything in Studio", "Two months free"] },
-  { name: "One Song Pass", price: "$5", period: "one payment", features: ["1 video export with sound", "No watermark", "Up to 10-minute songs", "Does not renew"] },
+  { name: "Pro", price: "$7.99", period: "per month", features: ["Everything in Free", "$1 for your first month, new customers only", "10 video exports a month with sound", "No watermark", "Up to 10-minute songs"] },
+  { name: "Pro, billed yearly", price: "$6.67", period: "per month, billed $79.99 yearly", features: ["Everything in Pro", "Save 17%"] },
+  { name: "Studio", price: "$15.99", period: "per month", features: ["Everything in Pro", "30 video exports a month", "Custom logo and colors", "Videos up to 20 minutes (10 on phones)"] },
+  { name: "Studio, billed yearly", price: "$13.33", period: "per month, billed $159.99 yearly", features: ["Everything in Studio", "Save 17%"] },
+  { name: "One Song Pass", price: "$4.99", period: "one payment", features: ["1 video export with sound", "No watermark", "Videos up to 20 minutes (10 on phones)", "Does not renew"] },
 ];
 
 export function HomePage({ content }: PageProps) {
