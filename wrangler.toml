@@ -1,0 +1,75 @@
+name = "audio-visualizer"
+main = "worker.mjs"
+compatibility_date = "2026-07-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+# An address the site does not have gets the built 404.html with status 404,
+# not an empty body (Mashup Maker's blank 404, 2026-11-24).
+not_found_handling = "404-page"
+
+[observability]
+enabled = true
+
+[version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-4b5ad5bb-24e-audio-visualize.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"
+
+[env.preview]
+name = "audio-visualizer-preview"
+workers_dev = true
+
+[env.preview.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.preview.observability]
+enabled = true
+
+[env.preview.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "audio-visualizer-preview"
+database_id = "9b5827e1-3541-406c-8130-5b1e7dd67f72"
+migrations_dir = "migrations"
+
+[env.preview.vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-4b5ad5bb-24e-audio-visualize.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "preview"
+
+[env.production]
+name = "audio-visualizer"
+workers_dev = true
+
+[env.production.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.production.observability]
+enabled = true
+
+[env.production.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "audio-visualizer-production"
+database_id = "aff97961-136f-4119-80a0-664d5fb80b47"
+migrations_dir = "migrations"
+
+[env.production.vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-4b5ad5bb-24e-audio-visualize.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"

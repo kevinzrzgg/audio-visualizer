@@ -1,0 +1,69 @@
+{
+  "title": "Terms of Service | Audio Visualizer",
+  "description": "The terms for using Audio Visualizer: your rights to the music you load and the videos you export, what a paid plan grants, acceptable use, and the limits on the site's liability.",
+  "h1": "Audio Visualizer terms of service",
+  "heroText": "These terms govern your use of Audio Visualizer, free or paid. By loading a song or creating an account you accept them. The core is simple: your music stays yours, the videos you export are yours to use, and you may only upload audio you have the right to use.",
+  "ctas": [
+    {
+      "label": "See the plans",
+      "href": "/pricing/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "using-the-tool",
+      "title": "Using the free tool",
+      "body": "The browser tool is offered without an account and without charge. It may be changed or withdrawn, and it comes without a guarantee of uninterrupted availability.",
+      "items": [
+        {
+          "title": "Your music",
+          "body": "You keep every right to the audio you load. You confirm you own it or have permission to use it, and Audio Visualizer claims no ownership."
+        },
+        {
+          "title": "Your videos",
+          "body": "Videos you render, whether as a beat reactive MP4 export or with a transparent background for layering in your editor, belong to you. There is no attribution requirement and no end card is added."
+        }
+      ]
+    },
+    {
+      "id": "paid-plans",
+      "title": "Paid plans",
+      "body": "A plan is a subscription or a one-time pass as described on the [pricing page](/pricing/). Subscriptions renew automatically until cancelled; cancelling keeps the plan active to the end of the period paid for.",
+      "items": [
+        {
+          "title": "Allowances",
+          "body": "Each plan has a monthly number of exports and a maximum video length. Unused exports do not carry over."
+        },
+        {
+          "title": "Reversed charges",
+          "body": "Refunds follow the [refund policy](/refund/). A reversed charge removes the plan's allowance at once."
+        }
+      ]
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "The service may not be used to break the law or to harm it. The following is not permitted.",
+      "items": [
+        {
+          "title": "Infringing material",
+          "body": "Audio or artwork you have no right to use, or videos that pass off someone else's work as yours."
+        },
+        {
+          "title": "Attacking the service",
+          "body": "Automating around the plan allowances, reselling access, or attempting to disrupt or overload the site."
+        }
+      ]
+    },
+    {
+      "id": "liability-and-changes",
+      "title": "Liability, ending and changes",
+      "body": "The site is provided as is. To the extent the law allows, Audio Visualizer is not liable for lost profits or for videos that a platform such as a social network rejects. The owner may suspend an account that breaks these terms. Terms are dated 10 December 2026; continued use after an update means acceptance."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

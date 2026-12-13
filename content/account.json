@@ -1,0 +1,103 @@
+{
+  "title": "Your Account | Audio Visualizer",
+  "description": "Your Audio Visualizer account: exports left this month, plan details, billing and your export history, including MP4 files and transparent-background videos, ready to download again.",
+  "h1": "Your Audio Visualizer account",
+  "heroText": "This page shows where your plan stands and what you have made with it. The numbers update as you export, so the count you see is the count you have.",
+  "ctas": [
+    {
+      "label": "Make another video",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "plan-and-usage",
+      "title": "Plan and usage",
+      "body": "The headline figures are the plan's name and the exports still available this month. They reset when a new billing period starts.",
+      "items": [
+        {
+          "title": "Plan",
+          "body": "The plan in force and whether it renews monthly or yearly, or is a one-time pass."
+        },
+        {
+          "title": "Exports left",
+          "body": "How many of the month's exports are unused, against the plan's total, which is listed on the [pricing page](/pricing/)."
+        },
+        {
+          "title": "Billing",
+          "body": "The next charge date for a subscription, or the date a cancelled plan ends. Cancelling takes effect at that date and is explained in the [refund policy](/refund/)."
+        }
+      ]
+    },
+    {
+      "id": "export-history",
+      "title": "Export history",
+      "body": "Every video you have rendered is listed with the settings that made it, and can be downloaded again without using another export.",
+      "table": {
+        "caption": "What each export record shows",
+        "columns": [
+          "Field",
+          "What it tells you"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "File",
+              "The MP4 export, ready to download again"
+            ],
+            "status": "working",
+            "recordKey": "export-file",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "Visual style",
+              "The look the music visualizer drew, and whether it was beat reactive"
+            ],
+            "status": "working",
+            "recordKey": "export-style",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "Aspect ratio",
+              "The frame shape chosen, such as wide or vertical for a phone screen"
+            ],
+            "status": "working",
+            "recordKey": "export-ratio",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "Background",
+              "Whether the video has a solid colour or a transparent background for layering over footage"
+            ],
+            "status": "working",
+            "recordKey": "export-background",
+            "observedAt": "2026-12-10"
+          },
+          {
+            "cells": [
+              "Length",
+              "The song's running time in the video, within the plan's maximum"
+            ],
+            "status": "working",
+            "recordKey": "export-length",
+            "observedAt": "2026-12-10"
+          }
+        ],
+        "lastCheckedAt": "2026-12-10"
+      }
+    },
+    {
+      "id": "account-settings",
+      "title": "Account settings",
+      "body": "Change the sign-in address, or delete the account and everything attached to it. Deletion follows the [privacy policy](/privacy/); a question about either goes through the [contact form](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}
