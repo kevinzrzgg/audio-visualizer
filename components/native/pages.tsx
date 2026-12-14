@@ -12,7 +12,7 @@ const paidTiers = [
   { name: "Pro, billed yearly", price: "$6.67", period: "per month, billed $79.99 yearly", features: ["Everything in Pro", "Save 17%"] },
   { name: "Studio", price: "$15.99", period: "per month", features: ["Everything in Pro", "30 video exports a month", "Custom logo and colors", "Videos up to 20 minutes (10 on phones)"] },
   { name: "Studio, billed yearly", price: "$13.33", period: "per month, billed $159.99 yearly", features: ["Everything in Studio", "Save 17%"] },
-  { name: "One Song Pass", price: "$4.99", period: "one payment", features: ["1 video export with sound", "No watermark", "Videos up to 20 minutes (10 on phones)", "Does not renew"] },
+  { name: "One Song Pass", price: "$4.99", period: "one payment", features: ["1 video export with sound", "No watermark", "Does not renew"] },
 ];
 
 export function HomePage({ content }: PageProps) {
@@ -34,7 +34,7 @@ export function HomePage({ content }: PageProps) {
       {body.map((section) => <Section key={section.id} section={section} />)}
       <Faq entries={(content.faq ?? []).map((f) => ({ question: f.question, answer: f.answer }))} title="Frequently asked questions" />
       {closing ? (
-        <Closing id={closing.id} title={closing.title} line={closing.body} action={<a className="av-btn" href="#tool">Open the visualizer</a>} />
+        <Closing id={closing.id} title={closing.title} line={closing.body} action={<a className="av-btn" href="#tool">Choose an audio file</a>} />
       ) : null}
     </Page>
   );

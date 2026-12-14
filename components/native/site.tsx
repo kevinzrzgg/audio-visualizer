@@ -8,12 +8,12 @@ import type { SiteConfig } from "../../lib/site-config";
 export const INK = "#160b1c";
 
 const css = `
-:root{--bg:#ff6fae;--surface:#ffe4ee;--text:#2b1436;--accent:#7a1255;--ink:#160b1c;--measure:82ch;--max:1320px}
+:root{--bg:#ff6fae;--surface:#ffe4ee;--text:#2b1436;--accent:#7a1255;--ink:#160b1c;--measure:66ch;--max:1320px;--type-display:clamp(2.6rem,5.4vw,4.25rem);--type-title:clamp(1.6rem,2.6vw,2.375rem)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font-family:Karla,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:Syne,system-ui,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.15;margin:0 0 .5em}
-h1{font-size:clamp(2.1rem,4.2vw,3.4rem)}h2{font-size:clamp(1.5rem,2.4vw,2rem)}h3{font-size:1.1rem}
+h1{font-size:var(--type-display)}h2{font-size:var(--type-title)}h3{font-size:1.1rem}
 p{margin:0 0 1em}a{color:var(--accent)}
 .av-skip{position:absolute;left:1rem;top:-4rem;background:var(--ink);color:#fff;padding:.6rem 1rem;border-radius:10px;z-index:50}
 .av-skip:focus{top:1rem}

@@ -22,10 +22,25 @@ export async function handleContact(request, env) {
   }
   // A filled honeypot is a bot: answer as if sent, store nothing.
   if (String(body?.website ?? "").trim()) return json({ ok: true });
+  const id = "msg_" + Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("");
+  let path = "/contact/";
+  const referer = request.headers.get("referer");
+  if (referer) {
+    try { path = new URL(referer).pathname || "/contact/"; } catch { /* keep the fallback */ }
+  }
+  const payload = JSON.stringify({ name, email, message });
+  const createdAt = new Date().toISOString();
   try {
-    await env.DB.prepare(
-      "INSERT INTO contact_messages (name, email, topic, message) VALUES (?, ?, ?, ?)",
-    ).bind(name, email, topic, message).run();
+    // The owner's inbox table and the platform's contact-inbox table both
+    // receive the message (Shipsite reads shipsite_contact_messages).
+    await env.DB.batch([
+      env.DB.prepare(
+        "INSERT INTO contact_messages (name, email, topic, message) VALUES (?, ?, ?, ?)",
+      ).bind(name, email, topic, message),
+      env.DB.prepare(
+        "INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)",
+      ).bind(id, path, payload, createdAt),
+    ]);
     return json({ ok: true });
   } catch (error) {
     console.error("contact_store_failed", error?.message);
