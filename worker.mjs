@@ -111,6 +111,7 @@ export function cacheControlFor(pathname, status) {
 }
 
 import { handleContact } from "./backend/contact.mjs";
+import { handleSiteEvent } from "./backend/events.mjs";
 
 function withSecurityHeaders(response, request, env) {
   const preview = env.SHIPSITE_ENVIRONMENT === "preview";
@@ -129,6 +130,14 @@ export default {
     if (new URL(request.url).pathname === "/api/contact") {
       const contact = await handleContact(request, env);
       return withSecurityHeaders(contact, request, env);
+    }
+    // The measurement kit posts every event here before any static asset is
+    // consulted: the asset layer answers a POST to a non-existent file with
+    // 405 (Method Not Allowed), which dropped the site's whole first-party
+    // record.
+    if (new URL(request.url).pathname === "/api/_site/events") {
+      const events = await handleSiteEvent(request, env);
+      return withSecurityHeaders(events, request, env);
     }
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);

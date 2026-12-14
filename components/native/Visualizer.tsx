@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { reportPresetApplied } from "@/lib/site-events";
 
 /* The music visualizer: Web Audio API analyser on a local file, drawn to a canvas. */
 
@@ -384,12 +385,12 @@ export default function Visualizer() {
           </div>
           <div className="viz-row viz-selects">
             <label>Style
-              <select name="style" value={style} onChange={(e) => setStyle(e.target.value)}>
+              <select name="style" value={style} onChange={(e) => { setStyle(e.target.value); reportPresetApplied({ preset: e.target.value, kind: "style" }); }}>
                 {STYLES.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
               </select>
             </label>
             <label>Colors
-              <select name="colors" value={colors} onChange={(e) => setColors(e.target.value)}>
+              <select name="colors" value={colors} onChange={(e) => { setColors(e.target.value); reportPresetApplied({ preset: e.target.value, kind: "colors" }); }}>
                 {COLORS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
               </select>
             </label>
